@@ -1,0 +1,5 @@
+model,type,train_time_sec,test_top1,test_top3
+Teacher_DenseNet256,teacher,533.2983844000846,,
+Student_DenseNet121_samplewise_ATS,student_samplewise,407.94903749995865,14.0625,85.9375
+Student_DenseNet121_classwise_ATS,student_classwise,358.24091710010543,14.0625,42.1875
+Student_DenseNet121_learnable_ATS,student_learnable,372.80302640004084,57.8125,85.9375

@@ -1,0 +1,78 @@
+{
+    "train_losses": [
+        1.0805288255214691,
+        1.0725429356098175,
+        1.0510126650333405,
+        1.0426125824451447,
+        1.0263373851776123
+    ],
+    "train_accuracies": [
+        28.125,
+        29.427083015441895,
+        30.989583015441895,
+        27.34375,
+        28.645833015441895
+    ],
+    "train_top1_accuracies": [
+        28.125,
+        29.427083015441895,
+        30.989583015441895,
+        27.34375,
+        28.645833015441895
+    ],
+    "train_top3_accuracies": [
+        78.38541603088379,
+        75.52083206176758,
+        79.42708206176758,
+        86.19791603088379,
+        88.54166603088379
+    ],
+    "val_losses": [
+        1.379254142443339,
+        1.3737595876057942,
+        1.3696853319803874,
+        1.3660969734191895,
+        1.363638162612915
+    ],
+    "val_accuracies": [
+        18.75,
+        18.75,
+        18.75,
+        18.75,
+        18.75
+    ],
+    "val_top1_accuracies": [
+        18.75,
+        18.75,
+        18.75,
+        18.75,
+        18.75
+    ],
+    "val_top3_accuracies": [
+        81.25,
+        81.25,
+        81.25,
+        81.25,
+        81.25
+    ],
+    "best_epoch": 4,
+    "best_val_loss": 1.363638162612915,
+    "test_loss": 1.3049437999725342,
+    "test_top1_accuracy": 14.0625,
+    "test_top3_accuracy": 85.9375,
+    "training_time": 111.98677249997854,
+    "testing_time": 0.8124536999966949,
+    "plots": {
+        "loss_curve": "resnet128_MobileNetV2_KD\\Results\\student2\\loss_curve.png",
+        "accuracy_curve": "resnet128_MobileNetV2_KD\\Results\\student2\\accuracy_curve.png",
+        "top1_top3_comparison": "resnet128_MobileNetV2_KD\\Results\\student2\\top1_top3_comparison.png",
+        "Test_confusion_matrix": "resnet128_MobileNetV2_KD\\Results\\student2\\Test_confusion_matrix.png",
+        "Train_confusion_matrix": "resnet128_MobileNetV2_KD\\Results\\student2\\Train_confusion_matrix.png"
+    },
+    "reports": {
+        "Test_classification_report": "resnet128_MobileNetV2_KD\\Results\\student2\\Test_classification_report.txt",
+        "Train_classification_report": "resnet128_MobileNetV2_KD\\Results\\student2\\Train_classification_report.txt",
+        "training_metrics": "resnet128_MobileNetV2_KD\\Results\\student2\\training_metrics.txt",
+        "detailed_metrics": "resnet128_MobileNetV2_KD\\Results\\student2\\detailed_metrics.txt"
+    }
+}

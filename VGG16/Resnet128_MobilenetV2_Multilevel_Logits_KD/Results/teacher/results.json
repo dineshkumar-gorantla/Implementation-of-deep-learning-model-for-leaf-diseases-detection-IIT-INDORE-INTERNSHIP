@@ -1,0 +1,75 @@
+{
+    "train_losses": [
+        1.5031408071517944,
+        1.5247121751308441,
+        1.6017025113105774,
+        1.5722472965717316,
+        1.5836623013019562
+    ],
+    "train_accuracies": [
+        25.260416030883786,
+        26.041666507720944,
+        28.385416507720944,
+        34.63541603088379,
+        27.864583015441895
+    ],
+    "train_top1_accuracies": [
+        25.260416030883786,
+        26.041666507720944,
+        28.385416507720944,
+        34.63541603088379,
+        27.864583015441895
+    ],
+    "train_top3_accuracies": [
+        77.08333206176758,
+        70.57291603088379,
+        79.94791603088379,
+        73.95833206176758,
+        77.60416603088379
+    ],
+    "val_losses": [
+        1.3704127470652263,
+        1.391316016515096,
+        1.4069204330444336,
+        1.3796897530555725,
+        1.382763107617696
+    ],
+    "val_accuracies": [
+        18.75,
+        18.75,
+        18.75,
+        43.75,
+        43.75
+    ],
+    "val_top1_accuracies": [
+        18.75,
+        18.75,
+        18.75,
+        43.75,
+        43.75
+    ],
+    "val_top3_accuracies": [
+        81.25,
+        81.25,
+        81.25,
+        81.25,
+        81.25
+    ],
+    "test_loss": 1.225062370300293,
+    "test_top1_accuracy": 57.8125,
+    "test_top3_accuracy": 85.9375,
+    "training_time": 236.12898579996545,
+    "plots": {
+        "loss_curve": "Resnet128_MobilenetV2_Multilevel_Logits_KD\\Results\\teacher\\loss_curve.png",
+        "accuracy_curve": "Resnet128_MobilenetV2_Multilevel_Logits_KD\\Results\\teacher\\accuracy_curve.png",
+        "top1_top3_comparison": "Resnet128_MobilenetV2_Multilevel_Logits_KD\\Results\\teacher\\top1_top3_comparison.png",
+        "Test_confusion_matrix": "Resnet128_MobilenetV2_Multilevel_Logits_KD\\Results\\teacher\\confusion_matrix_Test_confusion_matrix.png.png",
+        "Train_confusion_matrix": "Resnet128_MobilenetV2_Multilevel_Logits_KD\\Results\\teacher\\confusion_matrix_Train_confusion_matrix.png.png"
+    },
+    "reports": {
+        "Test_classification_report": "Resnet128_MobilenetV2_Multilevel_Logits_KD\\Results\\teacher\\classification_report_Test_classification_report.txt.txt",
+        "Train_classification_report": "Resnet128_MobilenetV2_Multilevel_Logits_KD\\Results\\teacher\\classification_report_Train_classification_report.txt.txt",
+        "training_metrics": "Resnet128_MobilenetV2_Multilevel_Logits_KD\\Results\\teacher\\training_metrics.txt",
+        "detailed_metrics": "Resnet128_MobilenetV2_Multilevel_Logits_KD\\Results\\teacher\\detailed_metrics.txt"
+    }
+}

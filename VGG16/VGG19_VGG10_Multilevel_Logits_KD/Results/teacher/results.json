@@ -1,0 +1,75 @@
+{
+    "train_losses": [
+        2.08443084359169,
+        2.0343607664108276,
+        1.7621581554412842,
+        1.5622786581516266,
+        1.7835518717765808
+    ],
+    "train_accuracies": [
+        20.3125,
+        25.78125,
+        28.90625,
+        35.9375,
+        41.145833015441895
+    ],
+    "train_top1_accuracies": [
+        20.3125,
+        25.78125,
+        28.90625,
+        35.9375,
+        41.145833015441895
+    ],
+    "train_top3_accuracies": [
+        69.79166603088379,
+        68.4895830154419,
+        79.16666603088379,
+        83.85416603088379,
+        84.89583206176758
+    ],
+    "val_losses": [
+        1.384424368540446,
+        1.3637430667877197,
+        1.420340617497762,
+        1.3937313556671143,
+        1.4272546768188477
+    ],
+    "val_accuracies": [
+        18.75,
+        43.75,
+        18.75,
+        18.75,
+        18.75
+    ],
+    "val_top1_accuracies": [
+        18.75,
+        43.75,
+        18.75,
+        18.75,
+        18.75
+    ],
+    "val_top3_accuracies": [
+        81.25,
+        81.25,
+        81.25,
+        81.25,
+        81.25
+    ],
+    "test_loss": 1.3958734273910522,
+    "test_top1_accuracy": 14.0625,
+    "test_top3_accuracy": 85.9375,
+    "training_time": 393.9087057001889,
+    "plots": {
+        "loss_curve": "VGG19_VGG10_Multilevel_Logits_KD\\Results\\teacher\\loss_curve.png",
+        "accuracy_curve": "VGG19_VGG10_Multilevel_Logits_KD\\Results\\teacher\\accuracy_curve.png",
+        "top1_top3_comparison": "VGG19_VGG10_Multilevel_Logits_KD\\Results\\teacher\\top1_top3_comparison.png",
+        "Test_confusion_matrix": "VGG19_VGG10_Multilevel_Logits_KD\\Results\\teacher\\confusion_matrix_Test_confusion_matrix.png.png",
+        "Train_confusion_matrix": "VGG19_VGG10_Multilevel_Logits_KD\\Results\\teacher\\confusion_matrix_Train_confusion_matrix.png.png"
+    },
+    "reports": {
+        "Test_classification_report": "VGG19_VGG10_Multilevel_Logits_KD\\Results\\teacher\\classification_report_Test_classification_report.txt.txt",
+        "Train_classification_report": "VGG19_VGG10_Multilevel_Logits_KD\\Results\\teacher\\classification_report_Train_classification_report.txt.txt",
+        "training_metrics": "VGG19_VGG10_Multilevel_Logits_KD\\Results\\teacher\\training_metrics.txt",
+        "detailed_metrics": "VGG19_VGG10_Multilevel_Logits_KD\\Results\\teacher\\detailed_metrics.json"
+    }
+}

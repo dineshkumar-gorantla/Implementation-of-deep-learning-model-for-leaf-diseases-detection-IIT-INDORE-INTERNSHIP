@@ -1,0 +1,61 @@
+TRAINING METRICS (Final Epoch):
+=============================
+accuracy: 0.590
+top1_accuracy: 0.590
+top3_accuracy: 1.000
+precision_micro: 0.590
+precision_macro: 0.570
+precision_weighted: 0.582
+recall_micro: 0.590
+recall_macro: 0.563
+recall_weighted: 0.590
+f1_micro: 0.590
+f1_macro: 0.521
+f1_weighted: 0.543
+auc_micro: 0.840
+auc_macro: 0.805
+auc_weighted: 0.812
+loss: 1.060
+
+VALIDATION METRICS (Best Epoch):
+==============================
+accuracy: 0.524
+top1_accuracy: 0.524
+top3_accuracy: 0.952
+precision_micro: 0.524
+precision_macro: 0.403
+precision_weighted: 0.352
+recall_micro: 0.524
+recall_macro: 0.600
+recall_weighted: 0.524
+f1_micro: 0.524
+f1_macro: 0.479
+f1_weighted: 0.418
+auc_micro: 0.834
+auc_macro: 0.847
+auc_weighted: 0.827
+loss: 0.991
+
+TEST METRICS:
+=============
+accuracy: 0.391
+top1_accuracy: 0.391
+top3_accuracy: 1.000
+precision_micro: 0.391
+precision_macro: 0.349
+precision_weighted: 0.340
+recall_micro: 0.391
+recall_macro: 0.463
+recall_weighted: 0.391
+f1_micro: 0.391
+f1_macro: 0.367
+f1_weighted: 0.328
+auc_micro: 0.668
+auc_macro: 0.650
+auc_weighted: 0.644
+loss: 3.741
+
+TRAINING TIME:
+=============
+Total training time: 0:07:49
+Average time per epoch: 46.915 seconds

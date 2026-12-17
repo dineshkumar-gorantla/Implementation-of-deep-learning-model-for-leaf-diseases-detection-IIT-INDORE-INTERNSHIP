@@ -1,0 +1,75 @@
+{
+    "train_losses": [
+        1.6687265634536743,
+        1.5876834392547607,
+        1.5173968374729156,
+        1.3875491917133331,
+        1.4616992473602295
+    ],
+    "train_accuracies": [
+        23.697916507720947,
+        29.427083015441895,
+        28.125,
+        34.895833015441895,
+        25.260416507720944
+    ],
+    "train_top1_accuracies": [
+        23.697916507720947,
+        29.427083015441895,
+        28.125,
+        34.895833015441895,
+        25.260416507720944
+    ],
+    "train_top3_accuracies": [
+        75.26041603088379,
+        72.65625,
+        70.0520830154419,
+        78.125,
+        85.67708206176758
+    ],
+    "val_losses": [
+        182.464724222819,
+        3.5056327184041343,
+        2.0526349941889444,
+        1.77354629834493,
+        1.566086729367574
+    ],
+    "val_accuracies": [
+        18.75,
+        18.75,
+        16.666666666666668,
+        18.75,
+        19.791666666666668
+    ],
+    "val_top1_accuracies": [
+        18.75,
+        18.75,
+        16.666666666666668,
+        18.75,
+        19.791666666666668
+    ],
+    "val_top3_accuracies": [
+        56.25,
+        70.83333333333333,
+        81.25,
+        72.91666666666667,
+        84.375
+    ],
+    "test_loss": 1.853056252002716,
+    "test_top1_accuracy": 14.0625,
+    "test_top3_accuracy": 93.75,
+    "training_time": 1028.9018894999754,
+    "plots": {
+        "loss_curve": "Resnet110_effb1_Multilevel_Logits_KD\\Results\\teacher\\loss_curve.png",
+        "accuracy_curve": "Resnet110_effb1_Multilevel_Logits_KD\\Results\\teacher\\accuracy_curve.png",
+        "top1_top3_comparison": "Resnet110_effb1_Multilevel_Logits_KD\\Results\\teacher\\top1_top3_comparison.png",
+        "Test_confusion_matrix": "Resnet110_effb1_Multilevel_Logits_KD\\Results\\teacher\\confusion_matrix_Test_confusion_matrix.png.png",
+        "Train_confusion_matrix": "Resnet110_effb1_Multilevel_Logits_KD\\Results\\teacher\\confusion_matrix_Train_confusion_matrix.png.png"
+    },
+    "reports": {
+        "Test_classification_report": "Resnet110_effb1_Multilevel_Logits_KD\\Results\\teacher\\classification_report_Test_classification_report.txt.txt",
+        "Train_classification_report": "Resnet110_effb1_Multilevel_Logits_KD\\Results\\teacher\\classification_report_Train_classification_report.txt.txt",
+        "training_metrics": "Resnet110_effb1_Multilevel_Logits_KD\\Results\\teacher\\training_metrics.txt",
+        "detailed_metrics": "Resnet110_effb1_Multilevel_Logits_KD\\Results\\teacher\\detailed_metrics.json"
+    }
+}

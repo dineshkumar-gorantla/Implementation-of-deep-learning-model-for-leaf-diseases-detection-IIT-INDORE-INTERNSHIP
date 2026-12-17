@@ -1,0 +1,67 @@
+================================================================================
+DETAILED METRICS SUMMARY
+================================================================================
+
+TRAINING TIME
+--------------------------------------------------------------------------------
+Total Training Time (formatted): 00:02:27
+Total Training Time (seconds): 147.1665
+Total Epochs: 5
+
+FINAL TRAIN METRICS (Last Epoch)
+--------------------------------------------------------------------------------
+loss                         : 1.040958
+accuracy                     : 0.309896
+top1_accuracy                : 0.309896
+top3_accuracy                : 0.742188
+precision_micro              : 0.305556
+precision_macro              : 0.261548
+precision_weighted           : 0.261548
+recall_micro                 : 0.305556
+recall_macro                 : 0.305556
+recall_weighted              : 0.305556
+f1_micro                     : 0.305556
+f1_macro                     : 0.255548
+f1_weighted                  : 0.255548
+auc_micro                    : 0.562700
+auc_macro                    : 0.589163
+auc_weighted                 : 0.589163
+mean_entropy                 : 1.386167
+
+BEST VALIDATION METRICS (by loss if available)
+--------------------------------------------------------------------------------
+loss                         : 1.348224
+accuracy                     : 0.437500
+top1_accuracy                : 0.437500
+top3_accuracy                : 0.812500
+precision_micro              : 0.250000
+precision_macro              : 0.062500
+precision_weighted           : 0.062500
+recall_micro                 : 0.250000
+recall_macro                 : 0.250000
+recall_weighted              : 0.250000
+f1_micro                     : 0.250000
+f1_macro                     : 0.100000
+f1_weighted                  : 0.100000
+auc_micro                    : 0.484214
+auc_macro                    : 0.436857
+auc_weighted                 : 0.436857
+
+TEST METRICS
+--------------------------------------------------------------------------------
+loss                         : 1.297830
+accuracy                     : 0.578125
+top1_accuracy                : 0.578125
+top3_accuracy                : 0.859375
+precision_micro              : 0.250000
+precision_macro              : 0.062500
+precision_weighted           : 0.062500
+recall_micro                 : 0.250000
+recall_macro                 : 0.250000
+recall_weighted              : 0.250000
+f1_micro                     : 0.250000
+f1_macro                     : 0.100000
+f1_weighted                  : 0.100000
+auc_micro                    : 0.456533
+auc_macro                    : 0.326132
+auc_weighted                 : 0.326132

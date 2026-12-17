@@ -1,0 +1,27 @@
+================================================================================
+TRAINING METRICS SUMMARY
+================================================================================
+
+Total Training Time: 00:02:01
+Total Epochs: 5
+
+FINAL TEST METRICS:
+--------------------------------------------------------------------------------
+  loss: 1.0876
+  accuracy: 0.7031
+  top1_accuracy: 0.7031
+  top3_accuracy: 0.8594
+  precision_micro: 0.4722
+  precision_macro: 0.5300
+  precision_weighted: 0.5300
+  recall_micro: 0.4722
+  recall_macro: 0.4722
+  recall_weighted: 0.4722
+  f1_micro: 0.4722
+  f1_macro: 0.3782
+  f1_weighted: 0.3782
+  auc_micro: 0.6517
+  auc_macro: 0.8302
+  auc_weighted: 0.8302
+
+================================================================================

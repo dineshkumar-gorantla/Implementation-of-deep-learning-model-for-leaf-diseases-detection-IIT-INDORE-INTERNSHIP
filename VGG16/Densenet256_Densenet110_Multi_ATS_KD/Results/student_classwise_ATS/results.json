@@ -1,0 +1,73 @@
+{
+    "train_losses": [
+        1.023481234908104,
+        0.7759421467781067,
+        0.8013928979635239,
+        0.7806680202484131,
+        0.7527984529733658
+    ],
+    "train_accuracies": [
+        40.88541603088379,
+        65.625,
+        74.21875,
+        61.45833301544189,
+        67.96875
+    ],
+    "train_top1_accuracies": [
+        40.88541603088379,
+        65.625,
+        74.21875,
+        61.45833301544189,
+        67.96875
+    ],
+    "train_top3_accuracies": [
+        78.38541603088379,
+        97.65625,
+        91.92708206176758,
+        94.01041603088379,
+        97.65625
+    ],
+    "val_losses": [
+        1.3844552040100098,
+        1.378544569015503,
+        1.3815860748291016,
+        1.4017452796300252,
+        1.3721979061762493
+    ],
+    "val_accuracies": [
+        18.75,
+        43.75,
+        18.75,
+        18.75,
+        19.791666666666668
+    ],
+    "val_top1_accuracies": [
+        18.75,
+        43.75,
+        18.75,
+        18.75,
+        19.791666666666668
+    ],
+    "val_top3_accuracies": [
+        81.25,
+        81.25,
+        81.25,
+        81.25,
+        81.25
+    ],
+    "test_loss": 1.4244700074195862,
+    "test_top1_accuracy": 14.0625,
+    "test_top3_accuracy": 85.9375,
+    "training_time": 513.5754970000125,
+    "best_epoch": 4,
+    "best_val_loss": 1.3721979061762493,
+    "loss_curve": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_classwise_ATS\\loss_curve.png",
+    "accuracy_curve": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_classwise_ATS\\accuracy_curve.png",
+    "top1_top3_comparison": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_classwise_ATS\\top1_top3_comparison.png",
+    "Test_confusion_matrix": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_classwise_ATS\\Test_confusion_matrix.png",
+    "Train_confusion_matrix": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_classwise_ATS\\Train_confusion_matrix.png",
+    "Test_classification_report": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_classwise_ATS\\Test_classification_report.txt",
+    "Train_classification_report": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_classwise_ATS\\Train_classification_report.txt",
+    "training_metrics": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_classwise_ATS\\training_metrics.txt",
+    "detailed_metrics": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_classwise_ATS\\detailed_metrics.txt"
+}

@@ -1,0 +1,5 @@
+model,type,train_time_sec,test_top1,test_top3
+Teacher_VGG16,teacher,282.32529720000457,,
+Student_MobileNetV2_samplewise_ATS,student_samplewise,168.90877500001807,57.8125,85.9375
+Student_MobileNetV2_classwise_ATS,student_classwise,164.42261989996769,57.8125,85.9375
+Student_MobileNetV2_learnable_ATS,student_learnable,142.19125479995273,57.8125,85.9375

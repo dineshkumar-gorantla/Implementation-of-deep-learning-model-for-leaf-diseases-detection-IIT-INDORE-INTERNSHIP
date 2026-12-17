@@ -1,0 +1,76 @@
+======================================================================
+TRAINING METRICS (Final Epoch)
+======================================================================
+
+  loss                                     : 1.0065
+  accuracy                                 : 0.3073
+  top1_accuracy                            : 0.3073
+  top3_accuracy                            : 0.8932
+  precision_micro                          : 0.2870
+  precision_macro                          : 0.2899
+  precision_weighted                       : 0.2899
+  recall_micro                             : 0.2870
+  recall_macro                             : 0.2870
+  recall_weighted                          : 0.2870
+  f1_micro                                 : 0.2870
+  f1_macro                                 : 0.2677
+  f1_weighted                              : 0.2677
+  auc_micro                                : 0.6197
+  auc_macro                                : 0.6483
+  auc_weighted                             : 0.6483
+  temp_mean                                : 4.9611
+  temp_std                                 : 0.0503
+  temp_min                                 : 4.8408
+  temp_max                                 : 5.0419
+
+======================================================================
+VALIDATION METRICS (Best Epoch)
+======================================================================
+
+  Best epoch: 5
+
+  loss                                     : 1.3493
+  accuracy                                 : 0.4375
+  top1_accuracy                            : 0.4375
+  top3_accuracy                            : 0.8125
+  precision_micro                          : 0.2500
+  precision_macro                          : 0.0625
+  precision_weighted                       : 0.0625
+  recall_micro                             : 0.2500
+  recall_macro                             : 0.2500
+  recall_weighted                          : 0.2500
+  f1_micro                                 : 0.2500
+  f1_macro                                 : 0.1000
+  f1_weighted                              : 0.1000
+  auc_micro                                : 0.5495
+  auc_macro                                : 0.6980
+  auc_weighted                             : 0.6980
+
+======================================================================
+TEST METRICS
+======================================================================
+
+  loss                                     : 1.2809
+  accuracy                                 : 0.5781
+  top1_accuracy                            : 0.5781
+  top3_accuracy                            : 0.8594
+  precision_micro                          : 0.2500
+  precision_macro                          : 0.0625
+  precision_weighted                       : 0.0625
+  recall_micro                             : 0.2500
+  recall_macro                             : 0.2500
+  recall_weighted                          : 0.2500
+  f1_micro                                 : 0.2500
+  f1_macro                                 : 0.1000
+  f1_weighted                              : 0.1000
+  auc_micro                                : 0.5450
+  auc_macro                                : 0.6800
+  auc_weighted                             : 0.6800
+
+======================================================================
+TRAINING TIME
+======================================================================
+
+  Total training time                : 00:01:42
+  Average time per epoch             : 20.49 seconds
+  Total epochs                       : 5

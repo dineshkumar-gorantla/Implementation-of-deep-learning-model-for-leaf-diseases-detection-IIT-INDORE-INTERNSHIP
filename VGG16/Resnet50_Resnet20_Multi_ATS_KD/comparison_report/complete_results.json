@@ -1,0 +1,443 @@
+{
+    "experiment_name": "ResNet50_ResNet20_Multi_ATS_KD",
+    "configuration": {
+        "teacher_epochs": 5,
+        "student_epochs": 5,
+        "batch_size": 32,
+        "teacher_lr": 0.0001,
+        "student_lr": 0.0001,
+        "T_base": 5.0,
+        "T_min": 1.0,
+        "T_max": 15.0,
+        "ats_method": "max_logit",
+        "alpha": 0.75
+    },
+    "dataset": {
+        "num_classes": 4,
+        "train_samples": 108,
+        "val_samples": 72,
+        "test_samples": 36,
+        "class_names": [
+            "Grape___Black_rot",
+            "Grape___Esca",
+            "Grape___Leaf_blight",
+            "Grape___healthy"
+        ]
+    },
+    "results": {
+        "teacher": {
+            "training_time": 347.38710050005466,
+            "save_dir": "Resnet50_Resnet20_Multi_ATS_KD\\teacher"
+        },
+        "student1_samplewise": {
+            "train_losses": [
+                1.3025307357311249,
+                1.0051646083593369,
+                0.9516551643610001,
+                0.9620005339384079,
+                0.8411465883255005
+            ],
+            "train_accuracies": [
+                36.71875,
+                55.98958301544189,
+                64.84375,
+                58.333333253860474,
+                71.09375
+            ],
+            "train_top1_accuracies": [
+                36.71875,
+                55.98958301544189,
+                64.84375,
+                58.333333253860474,
+                71.09375
+            ],
+            "train_top3_accuracies": [
+                84.89583206176758,
+                94.53125,
+                96.09375,
+                89.84375,
+                94.79166603088379
+            ],
+            "val_losses": [
+                1.3244356314341228,
+                1.3532276153564453,
+                1.361120581626892,
+                1.3322646816571553,
+                1.3187766273816426
+            ],
+            "val_accuracies": [
+                43.75,
+                39.583333333333336,
+                46.875,
+                41.666666666666664,
+                44.791666666666664
+            ],
+            "val_top1_accuracies": [
+                43.75,
+                39.583333333333336,
+                46.875,
+                41.666666666666664,
+                44.791666666666664
+            ],
+            "val_top3_accuracies": [
+                81.25,
+                83.33333333333333,
+                81.25,
+                81.25,
+                81.25
+            ],
+            "best_epoch": 4,
+            "best_val_loss": 1.3187766273816426,
+            "test_loss": 1.1739164590835571,
+            "test_top1_accuracy": 57.8125,
+            "test_top3_accuracy": 85.9375,
+            "training_time": 231.24991380004212,
+            "testing_time": 16.459257600130513,
+            "ats_method": "max_logit",
+            "ats_granularity": "samplewise",
+            "temperature_config": {
+                "T_base": 5.0,
+                "T_min": 1.0,
+                "T_max": 15.0
+            },
+            "temperature_history": [
+                {
+                    "epoch": 0,
+                    "temp_mean": 5.023525714874268,
+                    "temp_std": 0.4759199619293213,
+                    "temp_min": 3.7073898315429688,
+                    "temp_max": 6.15580940246582
+                },
+                {
+                    "epoch": 1,
+                    "temp_mean": 5.023778438568115,
+                    "temp_std": 0.48278793692588806,
+                    "temp_min": 3.8594870567321777,
+                    "temp_max": 5.984987735748291
+                },
+                {
+                    "epoch": 2,
+                    "temp_mean": 5.023180961608887,
+                    "temp_std": 0.4671626687049866,
+                    "temp_min": 3.173372268676758,
+                    "temp_max": 6.1536865234375
+                },
+                {
+                    "epoch": 3,
+                    "temp_mean": 5.023150444030762,
+                    "temp_std": 0.4651124179363251,
+                    "temp_min": 3.2194957733154297,
+                    "temp_max": 5.876784801483154
+                },
+                {
+                    "epoch": 4,
+                    "temp_mean": 5.023608684539795,
+                    "temp_std": 0.4784601330757141,
+                    "temp_min": 3.4725279808044434,
+                    "temp_max": 5.926483154296875
+                }
+            ],
+            "plots": {
+                "loss_curve": "Resnet50_Resnet20_Multi_ATS_KD\\student1_samplewise_ATS\\loss_curve.png",
+                "accuracy_curve": "Resnet50_Resnet20_Multi_ATS_KD\\student1_samplewise_ATS\\accuracy_curve.png",
+                "top1_top3_comparison": "Resnet50_Resnet20_Multi_ATS_KD\\student1_samplewise_ATS\\top1_top3_comparison.png",
+                "Test_confusion_matrix": "Resnet50_Resnet20_Multi_ATS_KD\\student1_samplewise_ATS\\Test_confusion_matrix.png",
+                "Train_confusion_matrix": "Resnet50_Resnet20_Multi_ATS_KD\\student1_samplewise_ATS\\Train_confusion_matrix.png"
+            },
+            "reports": {
+                "Test_classification_report": "Resnet50_Resnet20_Multi_ATS_KD\\student1_samplewise_ATS\\Test_classification_report.txt",
+                "Train_classification_report": "Resnet50_Resnet20_Multi_ATS_KD\\student1_samplewise_ATS\\Train_classification_report.txt",
+                "training_metrics": "Resnet50_Resnet20_Multi_ATS_KD\\student1_samplewise_ATS\\training_metrics.txt",
+                "detailed_metrics": "Resnet50_Resnet20_Multi_ATS_KD\\student1_samplewise_ATS\\detailed_metrics.txt"
+            }
+        },
+        "student2_classwise": {
+            "train_losses": [
+                1.3521880805492401,
+                1.1899732053279877,
+                0.8309558928012848,
+                0.9495469927787781,
+                0.8425953686237335
+            ],
+            "train_accuracies": [
+                30.46875,
+                53.125,
+                79.6875,
+                63.80208301544189,
+                68.4895830154419
+            ],
+            "train_top1_accuracies": [
+                30.46875,
+                53.125,
+                79.6875,
+                63.80208301544189,
+                68.4895830154419
+            ],
+            "train_top3_accuracies": [
+                87.76041603088379,
+                89.32291603088379,
+                97.65625,
+                96.875,
+                96.875
+            ],
+            "val_losses": [
+                1.3006106615066528,
+                1.3836338619391124,
+                1.5038352310657501,
+                1.774314785997073,
+                2.1844105372826257
+            ],
+            "val_accuracies": [
+                43.75,
+                43.75,
+                43.75,
+                43.75,
+                43.75
+            ],
+            "val_top1_accuracies": [
+                43.75,
+                43.75,
+                43.75,
+                43.75,
+                43.75
+            ],
+            "val_top3_accuracies": [
+                82.29166666666667,
+                81.25,
+                81.25,
+                81.25,
+                82.29166666666667
+            ],
+            "best_epoch": 0,
+            "best_val_loss": 1.3006106615066528,
+            "test_loss": 1.6793679967522621,
+            "test_top1_accuracy": 57.8125,
+            "test_top3_accuracy": 85.9375,
+            "training_time": 229.9789248998277,
+            "testing_time": 16.617562799947336,
+            "ats_method": "max_logit",
+            "ats_granularity": "classwise",
+            "temperature_config": {
+                "T_base": 5.0,
+                "T_min": 1.0,
+                "T_max": 15.0
+            },
+            "temperature_history": [
+                {
+                    "epoch": 0,
+                    "temp_mean": 5.0,
+                    "temp_std": 1.1801117807408446e-06,
+                    "temp_min": 4.999998092651367,
+                    "temp_max": 5.000003814697266
+                },
+                {
+                    "epoch": 1,
+                    "temp_mean": 5.0,
+                    "temp_std": 9.310543305218744e-07,
+                    "temp_min": 4.999998092651367,
+                    "temp_max": 5.000001907348633
+                },
+                {
+                    "epoch": 2,
+                    "temp_mean": 5.0,
+                    "temp_std": 8.596304041930125e-07,
+                    "temp_min": 4.999997615814209,
+                    "temp_max": 5.000000953674316
+                },
+                {
+                    "epoch": 3,
+                    "temp_mean": 5.0,
+                    "temp_std": 8.172577281584381e-07,
+                    "temp_min": 4.999997615814209,
+                    "temp_max": 5.000000953674316
+                },
+                {
+                    "epoch": 4,
+                    "temp_mean": 4.999999046325684,
+                    "temp_std": 3.9752321754349396e-06,
+                    "temp_min": 4.999983787536621,
+                    "temp_max": 5.000001907348633
+                }
+            ],
+            "plots": {
+                "loss_curve": "Resnet50_Resnet20_Multi_ATS_KD\\student2_classwise_ATS\\loss_curve.png",
+                "accuracy_curve": "Resnet50_Resnet20_Multi_ATS_KD\\student2_classwise_ATS\\accuracy_curve.png",
+                "top1_top3_comparison": "Resnet50_Resnet20_Multi_ATS_KD\\student2_classwise_ATS\\top1_top3_comparison.png",
+                "Test_confusion_matrix": "Resnet50_Resnet20_Multi_ATS_KD\\student2_classwise_ATS\\Test_confusion_matrix.png",
+                "Train_confusion_matrix": "Resnet50_Resnet20_Multi_ATS_KD\\student2_classwise_ATS\\Train_confusion_matrix.png"
+            },
+            "reports": {
+                "Test_classification_report": "Resnet50_Resnet20_Multi_ATS_KD\\student2_classwise_ATS\\Test_classification_report.txt",
+                "Train_classification_report": "Resnet50_Resnet20_Multi_ATS_KD\\student2_classwise_ATS\\Train_classification_report.txt",
+                "training_metrics": "Resnet50_Resnet20_Multi_ATS_KD\\student2_classwise_ATS\\training_metrics.txt",
+                "detailed_metrics": "Resnet50_Resnet20_Multi_ATS_KD\\student2_classwise_ATS\\detailed_metrics.txt"
+            }
+        },
+        "student3_learnable": {
+            "train_losses": [
+                1.1942043602466583,
+                0.9872748702764511,
+                0.9392107576131821,
+                0.8375362604856491,
+                0.8917909413576126
+            ],
+            "train_accuracies": [
+                38.802083015441895,
+                54.94791603088379,
+                56.51041603088379,
+                71.09375,
+                68.75
+            ],
+            "train_top1_accuracies": [
+                38.802083015441895,
+                54.94791603088379,
+                56.51041603088379,
+                71.09375,
+                68.75
+            ],
+            "train_top3_accuracies": [
+                78.125,
+                87.23958206176758,
+                96.875,
+                96.09375,
+                94.01041603088379
+            ],
+            "val_losses": [
+                1.319956382115682,
+                1.3884504834810893,
+                1.620436429977417,
+                1.5250942309697468,
+                1.5524802803993225
+            ],
+            "val_accuracies": [
+                43.75,
+                43.75,
+                43.75,
+                43.75,
+                40.625
+            ],
+            "val_top1_accuracies": [
+                43.75,
+                43.75,
+                43.75,
+                43.75,
+                40.625
+            ],
+            "val_top3_accuracies": [
+                81.25,
+                81.25,
+                81.25,
+                81.25,
+                81.25
+            ],
+            "best_epoch": 0,
+            "best_val_loss": 1.319956382115682,
+            "test_loss": 1.232805758714676,
+            "test_top1_accuracy": 57.8125,
+            "test_top3_accuracy": 85.9375,
+            "training_time": 245.79845540015958,
+            "testing_time": 16.608117599971592,
+            "ats_method": "learnable",
+            "ats_granularity": "learnable",
+            "temperature_config": {
+                "T_base": 5.0,
+                "T_min": 1.0,
+                "T_max": 15.0
+            },
+            "temperature_history": [
+                {
+                    "epoch": 0,
+                    "temp_mean": 12.666664123535156,
+                    "temp_std": 1.9073486328125e-06,
+                    "temp_min": 12.666666030883789,
+                    "temp_max": 12.666666030883789
+                },
+                {
+                    "epoch": 1,
+                    "temp_mean": 12.666664123535156,
+                    "temp_std": 1.9073486328125e-06,
+                    "temp_min": 12.666666030883789,
+                    "temp_max": 12.666666030883789
+                },
+                {
+                    "epoch": 2,
+                    "temp_mean": 12.666664123535156,
+                    "temp_std": 1.9073486328125e-06,
+                    "temp_min": 12.666666030883789,
+                    "temp_max": 12.666666030883789
+                },
+                {
+                    "epoch": 3,
+                    "temp_mean": 12.666664123535156,
+                    "temp_std": 1.9073486328125e-06,
+                    "temp_min": 12.666666030883789,
+                    "temp_max": 12.666666030883789
+                },
+                {
+                    "epoch": 4,
+                    "temp_mean": 12.666664123535156,
+                    "temp_std": 1.9073486328125e-06,
+                    "temp_min": 12.666666030883789,
+                    "temp_max": 12.666666030883789
+                }
+            ],
+            "plots": {
+                "loss_curve": "Resnet50_Resnet20_Multi_ATS_KD\\student3_learnable_ATS\\loss_curve.png",
+                "accuracy_curve": "Resnet50_Resnet20_Multi_ATS_KD\\student3_learnable_ATS\\accuracy_curve.png",
+                "top1_top3_comparison": "Resnet50_Resnet20_Multi_ATS_KD\\student3_learnable_ATS\\top1_top3_comparison.png",
+                "Test_confusion_matrix": "Resnet50_Resnet20_Multi_ATS_KD\\student3_learnable_ATS\\Test_confusion_matrix.png",
+                "Train_confusion_matrix": "Resnet50_Resnet20_Multi_ATS_KD\\student3_learnable_ATS\\Train_confusion_matrix.png"
+            },
+            "reports": {
+                "Test_classification_report": "Resnet50_Resnet20_Multi_ATS_KD\\student3_learnable_ATS\\Test_classification_report.txt",
+                "Train_classification_report": "Resnet50_Resnet20_Multi_ATS_KD\\student3_learnable_ATS\\Train_classification_report.txt",
+                "training_metrics": "Resnet50_Resnet20_Multi_ATS_KD\\student3_learnable_ATS\\training_metrics.txt",
+                "detailed_metrics": "Resnet50_Resnet20_Multi_ATS_KD\\student3_learnable_ATS\\detailed_metrics.txt"
+            }
+        },
+        "comparison": {
+            "Model": [
+                "Teacher (Baseline)",
+                "Student1 (Samplewise ATS)",
+                "Student2 (Classwise ATS)",
+                "Student3 (Learnable ATS)"
+            ],
+            "Test Top-1 Accuracy (%)": [
+                "-",
+                "57.81",
+                "57.81",
+                "57.81"
+            ],
+            "Test Top-3 Accuracy (%)": [
+                "-",
+                "85.94",
+                "85.94",
+                "85.94"
+            ],
+            "Test Loss": [
+                "-",
+                "1.1739",
+                "1.6794",
+                "1.2328"
+            ],
+            "Training Time (s)": [
+                "347.39",
+                "285.40",
+                "282.59",
+                "300.06"
+            ],
+            "Best Epoch": [
+                "-",
+                "4",
+                "0",
+                "0"
+            ],
+            "Best Val Loss": [
+                "-",
+                "1.3188",
+                "1.3006",
+                "1.3200"
+            ]
+        }
+    }
+}

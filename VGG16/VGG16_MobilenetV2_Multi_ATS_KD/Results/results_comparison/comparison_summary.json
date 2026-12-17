@@ -1,0 +1,28 @@
+[
+    {
+        "model": "Teacher_VGG16",
+        "type": "teacher",
+        "train_time_sec": 282.32529720000457
+    },
+    {
+        "model": "Student_MobileNetV2_samplewise_ATS",
+        "type": "student_samplewise",
+        "train_time_sec": 168.90877500001807,
+        "test_top1": 57.8125,
+        "test_top3": 85.9375
+    },
+    {
+        "model": "Student_MobileNetV2_classwise_ATS",
+        "type": "student_classwise",
+        "train_time_sec": 164.42261989996769,
+        "test_top1": 57.8125,
+        "test_top3": 85.9375
+    },
+    {
+        "model": "Student_MobileNetV2_learnable_ATS",
+        "type": "student_learnable",
+        "train_time_sec": 142.19125479995273,
+        "test_top1": 57.8125,
+        "test_top3": 85.9375
+    }
+]

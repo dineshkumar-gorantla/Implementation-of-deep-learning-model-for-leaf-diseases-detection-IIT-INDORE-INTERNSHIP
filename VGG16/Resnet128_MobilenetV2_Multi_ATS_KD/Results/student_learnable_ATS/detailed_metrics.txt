@@ -1,0 +1,26 @@
+TRAINING METRICS (Final Epoch):
+============================
+loss: 1.0374
+accuracy: 0.2865
+top1_accuracy: 0.2865
+top3_accuracy: 0.8698
+precision_micro: 0.2778
+precision_macro: 0.3252
+precision_weighted: 0.3252
+recall_micro: 0.2778
+recall_macro: 0.2778
+recall_weighted: 0.2778
+f1_micro: 0.2778
+f1_macro: 0.2564
+f1_weighted: 0.2564
+auc_micro: 0.5886
+auc_macro: 0.6095
+auc_weighted: 0.6095
+temp_mean: 12.6667
+temp_std: 0.0000
+temp_min: 12.6667
+temp_max: 12.6667
+mean: 12.6667
+std: 0.0000
+min: 12.6667
+max: 12.6667

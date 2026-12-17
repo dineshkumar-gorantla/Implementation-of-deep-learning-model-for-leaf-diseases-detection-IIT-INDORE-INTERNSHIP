@@ -1,0 +1,308 @@
+{
+    "experiment_name": "VGG38_ShufflenetV2_Multi_ATS_KD",
+    "configuration": {
+        "teacher_epochs": 5,
+        "student_epochs": 5,
+        "batch_size": 32,
+        "teacher_lr": 0.0001,
+        "student_lr": 0.0001,
+        "T_base": 5.0,
+        "T_min": 1.0,
+        "T_max": 15.0,
+        "ats_method": "max_logit",
+        "alpha": 0.75
+    },
+    "dataset": {
+        "num_classes": 4,
+        "train_samples": 108,
+        "val_samples": 72,
+        "test_samples": 36,
+        "class_names": [
+            "Grape___Black_rot",
+            "Grape___Esca",
+            "Grape___Leaf_blight",
+            "Grape___healthy"
+        ]
+    },
+    "results": {
+        "teacher": {
+            "training_time": 329.0182650000788,
+            "save_dir": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\teacher"
+        },
+        "student1_samplewise": {
+            "train_losses": [
+                1.0399187803268433,
+                1.0103319585323334,
+                1.0322498381137848,
+                1.0391175150871277,
+                1.0065261721611023
+            ],
+            "train_accuracies": [
+                21.614583253860474,
+                28.90625,
+                35.41666603088379,
+                29.947916507720944,
+                30.729166030883786
+            ],
+            "train_top1_accuracies": [
+                21.614583253860474,
+                28.90625,
+                35.41666603088379,
+                29.947916507720944,
+                30.729166030883786
+            ],
+            "train_top3_accuracies": [
+                79.4270830154419,
+                87.5,
+                86.45833206176758,
+                83.59375,
+                89.32291603088379
+            ],
+            "val_losses": [
+                1.3870521783828735,
+                1.3785105148951213,
+                1.3641046682993572,
+                1.3525652885437012,
+                1.3493333260218303
+            ],
+            "val_accuracies": [
+                18.75,
+                18.75,
+                18.75,
+                43.75,
+                43.75
+            ],
+            "val_top1_accuracies": [
+                18.75,
+                18.75,
+                18.75,
+                43.75,
+                43.75
+            ],
+            "val_top3_accuracies": [
+                81.25,
+                81.25,
+                81.25,
+                81.25,
+                81.25
+            ],
+            "test_loss": 1.2809428572654724,
+            "test_top1_accuracy": 57.8125,
+            "test_top3_accuracy": 85.9375,
+            "training_time": 102.45593210007064,
+            "best_epoch": 4,
+            "best_val_loss": 1.3493333260218303,
+            "plots": {
+                "loss_curve": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student1_samplewise_ATS\\loss_curve.png",
+                "accuracy_curve": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student1_samplewise_ATS\\accuracy_curve.png",
+                "top1_top3_comparison": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student1_samplewise_ATS\\top1_top3_comparison.png",
+                "Test_confusion_matrix": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student1_samplewise_ATS\\Test_confusion_matrix.png",
+                "Train_confusion_matrix": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student1_samplewise_ATS\\Train_confusion_matrix.png"
+            },
+            "reports": {
+                "Test_classification_report": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student1_samplewise_ATS\\Test_classification_report.txt",
+                "Train_classification_report": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student1_samplewise_ATS\\Train_classification_report.txt",
+                "training_metrics": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student1_samplewise_ATS\\training_metrics.txt",
+                "detailed_metrics": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student1_samplewise_ATS\\detailed_metrics.txt"
+            }
+        },
+        "student2_classwise": {
+            "train_losses": [
+                1.0575277656316757,
+                1.0438816845417023,
+                1.0473644137382507,
+                1.0052640736103058,
+                1.0216310769319534
+            ],
+            "train_accuracies": [
+                25.520833015441895,
+                24.739583253860474,
+                28.125,
+                37.5,
+                42.96875
+            ],
+            "train_top1_accuracies": [
+                25.520833015441895,
+                24.739583253860474,
+                28.125,
+                37.5,
+                42.96875
+            ],
+            "train_top3_accuracies": [
+                77.60416603088379,
+                78.38541603088379,
+                84.375,
+                86.19791603088379,
+                83.85416603088379
+            ],
+            "val_losses": [
+                1.3868344624837239,
+                1.385961651802063,
+                1.3837236563364665,
+                1.3799906571706135,
+                1.375407338142395
+            ],
+            "val_accuracies": [
+                18.75,
+                18.75,
+                18.75,
+                18.75,
+                18.75
+            ],
+            "val_top1_accuracies": [
+                18.75,
+                18.75,
+                18.75,
+                18.75,
+                18.75
+            ],
+            "val_top3_accuracies": [
+                81.25,
+                81.25,
+                81.25,
+                81.25,
+                81.25
+            ],
+            "test_loss": 1.3212912678718567,
+            "test_top1_accuracy": 14.0625,
+            "test_top3_accuracy": 85.9375,
+            "training_time": 106.38605380011722,
+            "best_epoch": 4,
+            "best_val_loss": 1.375407338142395,
+            "plots": {
+                "loss_curve": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student2_classwise_ATS\\loss_curve.png",
+                "accuracy_curve": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student2_classwise_ATS\\accuracy_curve.png",
+                "top1_top3_comparison": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student2_classwise_ATS\\top1_top3_comparison.png",
+                "Test_confusion_matrix": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student2_classwise_ATS\\Test_confusion_matrix.png",
+                "Train_confusion_matrix": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student2_classwise_ATS\\Train_confusion_matrix.png"
+            },
+            "reports": {
+                "Test_classification_report": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student2_classwise_ATS\\Test_classification_report.txt",
+                "Train_classification_report": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student2_classwise_ATS\\Train_classification_report.txt",
+                "training_metrics": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student2_classwise_ATS\\training_metrics.txt",
+                "detailed_metrics": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student2_classwise_ATS\\detailed_metrics.txt"
+            }
+        },
+        "student3_learnable": {
+            "train_losses": [
+                1.054800659418106,
+                1.031316101551056,
+                1.0268572568893433,
+                0.997495174407959,
+                0.9959160387516022
+            ],
+            "train_accuracies": [
+                25.0,
+                33.85416603088379,
+                34.375,
+                47.395833015441895,
+                37.5
+            ],
+            "train_top1_accuracies": [
+                25.0,
+                33.85416603088379,
+                34.375,
+                47.395833015441895,
+                37.5
+            ],
+            "train_top3_accuracies": [
+                66.40625,
+                83.33333206176758,
+                81.51041603088379,
+                86.97916603088379,
+                89.0625
+            ],
+            "val_losses": [
+                1.3759702046712239,
+                1.3694351116816204,
+                1.3636666933695476,
+                1.3589861790339153,
+                1.359890063603719
+            ],
+            "val_accuracies": [
+                43.75,
+                43.75,
+                18.75,
+                18.75,
+                18.75
+            ],
+            "val_top1_accuracies": [
+                43.75,
+                43.75,
+                18.75,
+                18.75,
+                18.75
+            ],
+            "val_top3_accuracies": [
+                81.25,
+                81.25,
+                81.25,
+                81.25,
+                81.25
+            ],
+            "test_loss": 1.3055824041366577,
+            "test_top1_accuracy": 14.0625,
+            "test_top3_accuracy": 85.9375,
+            "training_time": 118.99353679991327,
+            "best_epoch": 3,
+            "best_val_loss": 1.3589861790339153,
+            "plots": {
+                "loss_curve": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student3_learnable_ATS\\loss_curve.png",
+                "accuracy_curve": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student3_learnable_ATS\\accuracy_curve.png",
+                "top1_top3_comparison": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student3_learnable_ATS\\top1_top3_comparison.png",
+                "Test_confusion_matrix": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student3_learnable_ATS\\Test_confusion_matrix.png",
+                "Train_confusion_matrix": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student3_learnable_ATS\\Train_confusion_matrix.png"
+            },
+            "reports": {
+                "Test_classification_report": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student3_learnable_ATS\\Test_classification_report.txt",
+                "Train_classification_report": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student3_learnable_ATS\\Train_classification_report.txt",
+                "training_metrics": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student3_learnable_ATS\\training_metrics.txt",
+                "detailed_metrics": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student3_learnable_ATS\\detailed_metrics.txt"
+            }
+        },
+        "comparison": {
+            "Model": [
+                "Teacher (Baseline)",
+                "Student1 (Samplewise ATS)",
+                "Student2 (Classwise ATS)",
+                "Student3 (Learnable ATS)"
+            ],
+            "Test Top-1 Accuracy (%)": [
+                "-",
+                "57.81",
+                "14.06",
+                "14.06"
+            ],
+            "Test Top-3 Accuracy (%)": [
+                "-",
+                "85.94",
+                "85.94",
+                "85.94"
+            ],
+            "Test Loss": [
+                "-",
+                "1.2809",
+                "1.3213",
+                "1.3056"
+            ],
+            "Training Time (s)": [
+                "329.02",
+                "105.72",
+                "109.90",
+                "122.39"
+            ],
+            "Best Epoch": [
+                "-",
+                "4",
+                "4",
+                "3"
+            ],
+            "Best Val Loss": [
+                "-",
+                "1.3493",
+                "1.3754",
+                "1.3590"
+            ]
+        }
+    }
+}

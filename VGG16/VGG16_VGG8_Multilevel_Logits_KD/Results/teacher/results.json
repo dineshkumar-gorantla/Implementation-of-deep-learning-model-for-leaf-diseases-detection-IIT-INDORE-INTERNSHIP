@@ -1,0 +1,75 @@
+{
+    "train_losses": [
+        1.3873446881771088,
+        1.3861898183822632,
+        1.384970337152481,
+        1.3846634030342102,
+        1.3469476103782654
+    ],
+    "train_accuracies": [
+        24.739583015441895,
+        28.90625,
+        28.90625,
+        28.385416030883786,
+        25.0
+    ],
+    "train_top1_accuracies": [
+        24.739583015441895,
+        28.90625,
+        28.90625,
+        28.385416030883786,
+        25.0
+    ],
+    "train_top3_accuracies": [
+        69.79166603088379,
+        75.0,
+        81.25,
+        81.77083206176758,
+        72.3958330154419
+    ],
+    "val_losses": [
+        1.3892065684000652,
+        1.388396183649699,
+        1.3883801698684692,
+        1.3911612033843994,
+        1.2955610354741414
+    ],
+    "val_accuracies": [
+        18.75,
+        18.75,
+        18.75,
+        17.708333333333332,
+        26.041666666666668
+    ],
+    "val_top1_accuracies": [
+        18.75,
+        18.75,
+        18.75,
+        17.708333333333332,
+        26.041666666666668
+    ],
+    "val_top3_accuracies": [
+        56.25,
+        56.25,
+        56.25,
+        56.25,
+        56.25
+    ],
+    "test_loss": 1.3205161690711975,
+    "test_top1_accuracy": 18.75,
+    "test_top3_accuracy": 42.1875,
+    "training_time": 205.6172984999139,
+    "plots": {
+        "loss_curve": "VGG16_VGG8_Multilevel_Logits_KD\\Results\\teacher\\loss_curve.png",
+        "accuracy_curve": "VGG16_VGG8_Multilevel_Logits_KD\\Results\\teacher\\accuracy_curve.png",
+        "top1_top3_comparison": "VGG16_VGG8_Multilevel_Logits_KD\\Results\\teacher\\top1_top3_comparison.png",
+        "Test_confusion_matrix": "VGG16_VGG8_Multilevel_Logits_KD\\Results\\teacher\\confusion_matrix_Test_confusion_matrix.png.png",
+        "Train_confusion_matrix": "VGG16_VGG8_Multilevel_Logits_KD\\Results\\teacher\\confusion_matrix_Train_confusion_matrix.png.png"
+    },
+    "reports": {
+        "Test_classification_report": "VGG16_VGG8_Multilevel_Logits_KD\\Results\\teacher\\classification_report_Test_classification_report.txt.txt",
+        "Train_classification_report": "VGG16_VGG8_Multilevel_Logits_KD\\Results\\teacher\\classification_report_Train_classification_report.txt.txt",
+        "training_metrics": "VGG16_VGG8_Multilevel_Logits_KD\\Results\\teacher\\training_metrics.txt",
+        "detailed_metrics": "VGG16_VGG8_Multilevel_Logits_KD\\Results\\teacher\\detailed_metrics.json"
+    }
+}

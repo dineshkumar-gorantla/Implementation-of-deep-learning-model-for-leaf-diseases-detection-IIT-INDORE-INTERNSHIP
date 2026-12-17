@@ -1,0 +1,75 @@
+{
+    "train_losses": [
+        1.251591295003891,
+        1.0680585354566574,
+        0.8390424400568008,
+        0.7232723981142044,
+        0.6743411272764206
+    ],
+    "train_accuracies": [
+        44.53125,
+        57.8125,
+        72.13541603088379,
+        77.86458206176758,
+        77.60416603088379
+    ],
+    "train_top1_accuracies": [
+        44.53125,
+        57.8125,
+        72.13541603088379,
+        77.86458206176758,
+        77.60416603088379
+    ],
+    "train_top3_accuracies": [
+        85.15625,
+        94.79166603088379,
+        96.875,
+        95.3125,
+        95.3125
+    ],
+    "val_losses": [
+        1.3705843687057495,
+        1.3486987749735515,
+        1.3149343729019165,
+        1.294074793656667,
+        1.2390275200208027
+    ],
+    "val_accuracies": [
+        43.75,
+        43.75,
+        43.75,
+        43.75,
+        44.791666666666664
+    ],
+    "val_top1_accuracies": [
+        43.75,
+        43.75,
+        43.75,
+        43.75,
+        44.791666666666664
+    ],
+    "val_top3_accuracies": [
+        81.25,
+        81.25,
+        86.45833333333333,
+        85.41666666666667,
+        89.58333333333333
+    ],
+    "test_loss": 1.0883195400238037,
+    "test_top1_accuracy": 57.8125,
+    "test_top3_accuracy": 93.75,
+    "training_time": 757.172164699994,
+    "plots": {
+        "loss_curve": "Densenet256_Densenet110_Multilevel_Logits_KD\\Results\\teacher\\loss_curve.png",
+        "accuracy_curve": "Densenet256_Densenet110_Multilevel_Logits_KD\\Results\\teacher\\accuracy_curve.png",
+        "top1_top3_comparison": "Densenet256_Densenet110_Multilevel_Logits_KD\\Results\\teacher\\top1_top3_comparison.png",
+        "Test_confusion_matrix": "Densenet256_Densenet110_Multilevel_Logits_KD\\Results\\teacher\\confusion_matrix_Test_confusion_matrix.png.png",
+        "Train_confusion_matrix": "Densenet256_Densenet110_Multilevel_Logits_KD\\Results\\teacher\\confusion_matrix_Train_confusion_matrix.png.png"
+    },
+    "reports": {
+        "Test_classification_report": "Densenet256_Densenet110_Multilevel_Logits_KD\\Results\\teacher\\classification_report_Test_classification_report.txt.txt",
+        "Train_classification_report": "Densenet256_Densenet110_Multilevel_Logits_KD\\Results\\teacher\\classification_report_Train_classification_report.txt.txt",
+        "training_metrics": "Densenet256_Densenet110_Multilevel_Logits_KD\\Results\\teacher\\training_metrics.txt",
+        "detailed_metrics": "Densenet256_Densenet110_Multilevel_Logits_KD\\Results\\teacher\\detailed_metrics.json"
+    }
+}

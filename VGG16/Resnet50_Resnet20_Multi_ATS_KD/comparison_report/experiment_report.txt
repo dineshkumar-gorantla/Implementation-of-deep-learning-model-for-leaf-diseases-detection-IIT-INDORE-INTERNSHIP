@@ -1,0 +1,50 @@
+================================================================================
+RESNET50 -> RESNET20 MULTI-ATS KD EXPERIMENT
+================================================================================
+
+PHASE 1: TEACHER TRAINING
+--------------------------------------------------------------------------------
+Training Time: 00:05:47
+Save Directory: Resnet50_Resnet20_Multi_ATS_KD\teacher
+
+PHASE 2: STUDENT1 - SAMPLEWISE ATS
+--------------------------------------------------------------------------------
+Test Top-1 Accuracy: 57.81%
+Test Top-3 Accuracy: 85.94%
+Test Loss: 1.1739
+Training Time: 00:04:45
+Best Epoch: 4
+Best Val Loss: 1.3188
+Save Directory: Resnet50_Resnet20_Multi_ATS_KD\student1_samplewise_ATS
+
+PHASE 3: STUDENT2 - CLASSWISE ATS
+--------------------------------------------------------------------------------
+Test Top-1 Accuracy: 57.81%
+Test Top-3 Accuracy: 85.94%
+Test Loss: 1.6794
+Training Time: 00:04:42
+Best Epoch: 0
+Best Val Loss: 1.3006
+Save Directory: Resnet50_Resnet20_Multi_ATS_KD\student2_classwise_ATS
+
+PHASE 4: STUDENT3 - LEARNABLE ATS
+--------------------------------------------------------------------------------
+Test Top-1 Accuracy: 57.81%
+Test Top-3 Accuracy: 85.94%
+Test Loss: 1.2328
+Training Time: 00:05:00
+Best Epoch: 0
+Best Val Loss: 1.3200
+Save Directory: Resnet50_Resnet20_Multi_ATS_KD\student3_learnable_ATS
+
+COMPARISON SUMMARY
+--------------------------------------------------------------------------------
+Best Performer: Samplewise ATS with 57.81% accuracy
+Fastest Training: Classwise ATS
+
+Comparison Table:
+                    Model Test Top-1 Accuracy (%) Test Top-3 Accuracy (%) Test Loss Training Time (s) Best Epoch Best Val Loss
+       Teacher (Baseline)                       -                       -         -            347.39          -             -
+Student1 (Samplewise ATS)                   57.81                   85.94    1.1739            285.40          4        1.3188
+ Student2 (Classwise ATS)                   57.81                   85.94    1.6794            282.59          0        1.3006
+ Student3 (Learnable ATS)                   57.81                   85.94    1.2328            300.06          0        1.3200

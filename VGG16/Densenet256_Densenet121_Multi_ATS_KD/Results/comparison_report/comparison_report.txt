@@ -1,0 +1,8 @@
+DenseNet256 -> DenseNet121 Multi-ATS KD Comparison
+============================================================
+
+                             model               type  train_time_sec  test_top1  test_top3
+               Teacher_DenseNet256            teacher      533.298384        NaN        NaN
+Student_DenseNet121_samplewise_ATS student_samplewise      407.949037    14.0625    85.9375
+ Student_DenseNet121_classwise_ATS  student_classwise      358.240917    14.0625    42.1875
+ Student_DenseNet121_learnable_ATS  student_learnable      372.803026    57.8125    85.9375

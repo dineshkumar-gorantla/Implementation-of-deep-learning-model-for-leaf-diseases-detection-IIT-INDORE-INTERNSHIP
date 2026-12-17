@@ -1,0 +1,74 @@
+{
+    "train_losses": [
+        1.069366991519928,
+        1.06025630235672,
+        1.0547799468040466,
+        1.0557223558425903,
+        1.0346995890140533
+    ],
+    "train_accuracies": [
+        28.645833015441895,
+        19.270833253860474,
+        21.875,
+        26.041666507720944,
+        29.947916507720944
+    ],
+    "train_top1_accuracies": [
+        28.645833015441895,
+        19.270833253860474,
+        21.875,
+        26.041666507720944,
+        29.947916507720944
+    ],
+    "train_top3_accuracies": [
+        70.83333206176758,
+        76.5625,
+        70.3125,
+        74.47916603088379,
+        84.375
+    ],
+    "val_losses": [
+        1.3923337856928508,
+        1.392799178759257,
+        1.3912787437438965,
+        1.386042833328247,
+        1.3813318014144897
+    ],
+    "val_accuracies": [
+        18.75,
+        18.75,
+        18.75,
+        18.75,
+        18.75
+    ],
+    "val_top1_accuracies": [
+        18.75,
+        18.75,
+        18.75,
+        18.75,
+        18.75
+    ],
+    "val_top3_accuracies": [
+        56.25,
+        56.25,
+        81.25,
+        81.25,
+        81.25
+    ],
+    "best_epoch": 4,
+    "best_val_loss": 1.3813318014144897,
+    "test_loss": 1.3751262426376343,
+    "test_top1_accuracy": 14.0625,
+    "test_top3_accuracy": 85.9375,
+    "training_time": 157.60061510000378,
+    "testing_time": 0.3596774000907317,
+    "plots": {
+        "loss_curve": "VGG38_ShufflenetV2_KD\\Results\\student2\\loss_curve.png",
+        "accuracy_curve": "VGG38_ShufflenetV2_KD\\Results\\student2\\accuracy_curve.png",
+        "top1_top3_comparison": "VGG38_ShufflenetV2_KD\\Results\\student2\\top1_top3_comparison.png"
+    },
+    "reports": {
+        "training_metrics": "VGG38_ShufflenetV2_KD\\Results\\student2\\training_metrics.txt",
+        "detailed_metrics": "VGG38_ShufflenetV2_KD\\Results\\student2\\detailed_metrics.txt"
+    }
+}

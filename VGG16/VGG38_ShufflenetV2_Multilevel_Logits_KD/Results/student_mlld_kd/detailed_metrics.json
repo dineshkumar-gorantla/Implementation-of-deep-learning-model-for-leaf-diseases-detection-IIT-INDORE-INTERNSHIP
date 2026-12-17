@@ -1,0 +1,61 @@
+{
+    "train_history": [
+        {
+            "loss": 1.063687686409269,
+            "accuracy": 0.24107142857142858,
+            "top1_accuracy": 0.24107142857142858,
+            "top3_accuracy": 0.7589285714285714,
+            "precision_micro": 0.23148148148148148,
+            "precision_macro": 0.2505293619424054,
+            "precision_weighted": 0.25052936194240544,
+            "recall_micro": 0.23148148148148148,
+            "recall_macro": 0.23148148148148148,
+            "recall_weighted": 0.23148148148148148,
+            "f1_micro": 0.23148148148148148,
+            "f1_macro": 0.20760819635997418,
+            "f1_weighted": 0.20760819635997418,
+            "auc_micro": 0.4955989940557842,
+            "auc_macro": 0.5014860539551899,
+            "auc_weighted": 0.5014860539551897
+        }
+    ],
+    "val_history": [
+        {
+            "loss": 1.3870418204201593,
+            "accuracy": 0.25,
+            "top1_accuracy": 0.25,
+            "top3_accuracy": 0.75,
+            "precision_micro": 0.25,
+            "precision_macro": 0.0625,
+            "precision_weighted": 0.0625,
+            "recall_micro": 0.25,
+            "recall_macro": 0.25,
+            "recall_weighted": 0.25,
+            "f1_micro": 0.25,
+            "f1_macro": 0.1,
+            "f1_weighted": 0.1,
+            "auc_micro": 0.5080375514403292,
+            "auc_macro": 0.5321502057613169,
+            "auc_weighted": 0.5321502057613168
+        }
+    ],
+    "test_metrics": {
+        "loss": 1.388714361190796,
+        "accuracy": 0.225,
+        "top1_accuracy": 0.225,
+        "top3_accuracy": 0.775,
+        "precision_micro": 0.25,
+        "precision_macro": 0.0625,
+        "precision_weighted": 0.0625,
+        "recall_micro": 0.25,
+        "recall_macro": 0.25,
+        "recall_weighted": 0.25,
+        "f1_micro": 0.25,
+        "f1_macro": 0.1,
+        "f1_weighted": 0.1,
+        "auc_micro": 0.5090020576131687,
+        "auc_macro": 0.536008230452675,
+        "auc_weighted": 0.536008230452675
+    },
+    "training_time": 884.6286671999842
+}

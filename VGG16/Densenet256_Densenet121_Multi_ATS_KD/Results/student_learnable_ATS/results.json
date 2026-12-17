@@ -1,0 +1,73 @@
+{
+    "train_losses": [
+        0.9698513001203537,
+        0.8863667547702789,
+        0.7606472820043564,
+        0.6985413134098053,
+        0.7016957849264145
+    ],
+    "train_accuracies": [
+        46.35416603088379,
+        58.59375,
+        64.5833330154419,
+        74.21875,
+        73.9583330154419
+    ],
+    "train_top1_accuracies": [
+        46.35416603088379,
+        58.59375,
+        64.5833330154419,
+        74.21875,
+        73.9583330154419
+    ],
+    "train_top3_accuracies": [
+        89.0625,
+        88.80208206176758,
+        95.57291603088379,
+        95.3125,
+        95.57291603088379
+    ],
+    "val_losses": [
+        1.3902937173843384,
+        1.3939992189407349,
+        1.4021759430567424,
+        1.391959547996521,
+        1.3425272703170776
+    ],
+    "val_accuracies": [
+        18.75,
+        18.75,
+        18.75,
+        18.75,
+        44.791666666666664
+    ],
+    "val_top1_accuracies": [
+        18.75,
+        18.75,
+        18.75,
+        18.75,
+        44.791666666666664
+    ],
+    "val_top3_accuracies": [
+        56.25,
+        81.25,
+        64.58333333333333,
+        82.29166666666667,
+        81.25
+    ],
+    "test_loss": 1.3175143003463745,
+    "test_top1_accuracy": 57.8125,
+    "test_top3_accuracy": 85.9375,
+    "training_time": 314.31004299991764,
+    "best_epoch": 4,
+    "best_val_loss": 1.3425272703170776,
+    "loss_curve": "Densenet256_Densenet121_Multi_ATS_KD\\Results\\student_learnable_ATS\\loss_curve.png",
+    "accuracy_curve": "Densenet256_Densenet121_Multi_ATS_KD\\Results\\student_learnable_ATS\\accuracy_curve.png",
+    "top1_top3_comparison": "Densenet256_Densenet121_Multi_ATS_KD\\Results\\student_learnable_ATS\\top1_top3_comparison.png",
+    "Test_confusion_matrix": "Densenet256_Densenet121_Multi_ATS_KD\\Results\\student_learnable_ATS\\Test_confusion_matrix.png",
+    "Train_confusion_matrix": "Densenet256_Densenet121_Multi_ATS_KD\\Results\\student_learnable_ATS\\Train_confusion_matrix.png",
+    "Test_classification_report": "Densenet256_Densenet121_Multi_ATS_KD\\Results\\student_learnable_ATS\\Test_classification_report.txt",
+    "Train_classification_report": "Densenet256_Densenet121_Multi_ATS_KD\\Results\\student_learnable_ATS\\Train_classification_report.txt",
+    "training_metrics": "Densenet256_Densenet121_Multi_ATS_KD\\Results\\student_learnable_ATS\\training_metrics.txt",
+    "detailed_metrics": "Densenet256_Densenet121_Multi_ATS_KD\\Results\\student_learnable_ATS\\detailed_metrics.txt"
+}

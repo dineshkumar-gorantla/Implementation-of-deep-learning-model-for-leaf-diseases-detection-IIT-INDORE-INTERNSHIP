@@ -1,0 +1,97 @@
+================================================================================
+DETAILED METRICS SUMMARY
+================================================================================
+
+TRAINING TIME
+--------------------------------------------------------------------------------
+Total Training Time (formatted): 00:11:16
+Total Training Time (seconds): 676.1306
+Total Epochs: 5
+
+FINAL TRAIN METRICS
+--------------------------------------------------------------------------------
+loss                         : 0.799444
+accuracy                     : 0.789062
+top1_accuracy                : 0.789062
+top3_accuracy                : 0.955729
+precision_micro              : 0.796296
+precision_macro              : 0.854167
+precision_weighted           : 0.854167
+recall_micro                 : 0.796296
+recall_macro                 : 0.796296
+recall_weighted              : 0.796296
+f1_micro                     : 0.796296
+f1_macro                     : 0.803016
+f1_weighted                  : 0.803016
+auc_micro                    : 0.904064
+auc_macro                    : 0.921925
+auc_weighted                 : 0.921925
+mean_entropy                 : 0.928001
+
+BEST VALIDATION METRICS
+--------------------------------------------------------------------------------
+loss                         : 1.280228
+accuracy                     : 0.552083
+top1_accuracy                : 0.552083
+top3_accuracy                : 0.812500
+precision_micro              : 0.527778
+precision_macro              : 0.467219
+precision_weighted           : 0.467219
+recall_micro                 : 0.527778
+recall_macro                 : 0.527778
+recall_weighted              : 0.527778
+f1_micro                     : 0.527778
+f1_macro                     : 0.468030
+f1_weighted                  : 0.468030
+auc_micro                    : 0.694766
+auc_macro                    : 0.817130
+auc_weighted                 : 0.817130
+
+TEST METRICS
+--------------------------------------------------------------------------------
+loss                         : 1.321073
+accuracy                     : 0.515625
+top1_accuracy                : 0.515625
+top3_accuracy                : 0.859375
+precision_micro              : 0.527778
+precision_macro              : 0.447872
+precision_weighted           : 0.447872
+recall_micro                 : 0.527778
+recall_macro                 : 0.527778
+recall_weighted              : 0.527778
+f1_micro                     : 0.527778
+f1_macro                     : 0.467130
+f1_weighted                  : 0.467130
+auc_micro                    : 0.665895
+auc_macro                    : 0.792181
+auc_weighted                 : 0.792181
+
+================================================================================
+TRAIN CLASSIFICATION REPORT
+================================================================================
+
+                     precision    recall  f1-score   support
+
+  Grape___Black_rot     0.5789    0.8148    0.6769        27
+       Grape___Esca     0.0000    0.0000    0.0000        27
+Grape___Leaf_blight     0.4490    0.8148    0.5789        27
+    Grape___healthy     1.0000    0.7778    0.8750        27
+
+           accuracy                         0.6019       108
+          macro avg     0.5070    0.6019    0.5327       108
+       weighted avg     0.5070    0.6019    0.5327       108
+
+================================================================================
+TEST CLASSIFICATION REPORT
+================================================================================
+
+                     precision    recall  f1-score   support
+
+  Grape___Black_rot     0.6364    0.7778    0.7000         9
+       Grape___Esca     0.0000    0.0000    0.0000         9
+Grape___Leaf_blight     0.3889    0.7778    0.5185         9
+    Grape___healthy     1.0000    0.7778    0.8750         9
+
+           accuracy                         0.5833        36
+          macro avg     0.5063    0.5833    0.5234        36
+       weighted avg     0.5063    0.5833    0.5234        36

@@ -1,0 +1,7 @@
+{
+    "flops": "11.6 GMac",
+    "ptflops_params": "58.15 M",
+    "total_params": 58152004,
+    "estimated_memory_bytes": 232608016,
+    "avg_inference_time_sec": 0.1530878734588623
+}

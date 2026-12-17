@@ -1,0 +1,77 @@
+{
+    "train_losses": [
+        1.0399187803268433,
+        1.0103319585323334,
+        1.0322498381137848,
+        1.0391175150871277,
+        1.0065261721611023
+    ],
+    "train_accuracies": [
+        21.614583253860474,
+        28.90625,
+        35.41666603088379,
+        29.947916507720944,
+        30.729166030883786
+    ],
+    "train_top1_accuracies": [
+        21.614583253860474,
+        28.90625,
+        35.41666603088379,
+        29.947916507720944,
+        30.729166030883786
+    ],
+    "train_top3_accuracies": [
+        79.4270830154419,
+        87.5,
+        86.45833206176758,
+        83.59375,
+        89.32291603088379
+    ],
+    "val_losses": [
+        1.3870521783828735,
+        1.3785105148951213,
+        1.3641046682993572,
+        1.3525652885437012,
+        1.3493333260218303
+    ],
+    "val_accuracies": [
+        18.75,
+        18.75,
+        18.75,
+        43.75,
+        43.75
+    ],
+    "val_top1_accuracies": [
+        18.75,
+        18.75,
+        18.75,
+        43.75,
+        43.75
+    ],
+    "val_top3_accuracies": [
+        81.25,
+        81.25,
+        81.25,
+        81.25,
+        81.25
+    ],
+    "test_loss": 1.2809428572654724,
+    "test_top1_accuracy": 57.8125,
+    "test_top3_accuracy": 85.9375,
+    "training_time": 102.45593210007064,
+    "best_epoch": 4,
+    "best_val_loss": 1.3493333260218303,
+    "plots": {
+        "loss_curve": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student1_samplewise_ATS\\loss_curve.png",
+        "accuracy_curve": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student1_samplewise_ATS\\accuracy_curve.png",
+        "top1_top3_comparison": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student1_samplewise_ATS\\top1_top3_comparison.png",
+        "Test_confusion_matrix": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student1_samplewise_ATS\\Test_confusion_matrix.png",
+        "Train_confusion_matrix": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student1_samplewise_ATS\\Train_confusion_matrix.png"
+    },
+    "reports": {
+        "Test_classification_report": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student1_samplewise_ATS\\Test_classification_report.txt",
+        "Train_classification_report": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student1_samplewise_ATS\\Train_classification_report.txt",
+        "training_metrics": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student1_samplewise_ATS\\training_metrics.txt",
+        "detailed_metrics": "VGG38_ShufflenetV2_Multi_ATS_KD\\Results\\student1_samplewise_ATS\\detailed_metrics.txt"
+    }
+}

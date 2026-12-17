@@ -1,0 +1,56 @@
+﻿# Python environments
+**/vgg_env/
+**/venv/
+**/.venv/
+
+# Python cache
+**/__pycache__/
+*.pyc
+
+# Datasets
+**/dataset/
+**/datasets/
+**/dataset_split/
+**/maize_dataset/
+**/1_Maize_Dataset/
+**/PV_GrapeDataset_Splitted/
+
+# Model checkpoints
+*.pth
+*.pt
+*.h5
+*.keras
+*.ckpt
+
+# Logs and temporary files
+**/wandb/
+**/runs/
+*.log
+*.tmp
+
+# Dataset directories
+**/data/
+**/dataset/
+**/datasets/
+**/dataset_split/
+**/maize_dataset/
+**/1_Maize_Dataset/
+**/PV_GrapeDataset_Splitted/
+
+# Dataset image files
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+*.webp
+# Preserve research result graphs
+!**/Results/
+!**/Results/**
+
+*.pth
+*.pt
+*.h5
+*.keras
+*.ckpt

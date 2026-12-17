@@ -1,0 +1,225 @@
+{
+    "teacher_time_sec": 530.5905432000291,
+    "student_samplewise_time_sec": 578.8132041001227,
+    "student_classwise_time_sec": 585.5054697999731,
+    "student_learnable_time_sec": 687.9411742000375,
+    "samplewise_results": {
+        "train_losses": [
+            1.014974132180214,
+            0.7786430865526199,
+            0.6691643297672272,
+            0.6135455667972565,
+            0.7278961539268494
+        ],
+        "train_accuracies": [
+            45.57291603088379,
+            70.57291603088379,
+            77.60416603088379,
+            85.41666603088379,
+            76.82291603088379
+        ],
+        "train_top1_accuracies": [
+            45.57291603088379,
+            70.57291603088379,
+            77.60416603088379,
+            85.41666603088379,
+            76.82291603088379
+        ],
+        "train_top3_accuracies": [
+            82.55208206176758,
+            96.09375,
+            95.3125,
+            96.875,
+            97.65625
+        ],
+        "val_losses": [
+            1.3701306184132893,
+            1.3812808593114216,
+            1.4113587935765584,
+            1.4969256321589153,
+            1.5121078093846638
+        ],
+        "val_accuracies": [
+            43.75,
+            18.75,
+            18.75,
+            18.75,
+            18.75
+        ],
+        "val_top1_accuracies": [
+            43.75,
+            18.75,
+            18.75,
+            18.75,
+            18.75
+        ],
+        "val_top3_accuracies": [
+            81.25,
+            81.25,
+            81.25,
+            57.291666666666664,
+            82.29166666666667
+        ],
+        "test_loss": 1.5770928859710693,
+        "test_top1_accuracy": 14.0625,
+        "test_top3_accuracy": 87.5,
+        "training_time": 510.8536356999539,
+        "best_epoch": 0,
+        "best_val_loss": 1.3701306184132893,
+        "loss_curve": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_samplewise_ATS\\loss_curve.png",
+        "accuracy_curve": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_samplewise_ATS\\accuracy_curve.png",
+        "top1_top3_comparison": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_samplewise_ATS\\top1_top3_comparison.png",
+        "Test_confusion_matrix": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_samplewise_ATS\\Test_confusion_matrix.png",
+        "Train_confusion_matrix": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_samplewise_ATS\\Train_confusion_matrix.png",
+        "Test_classification_report": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_samplewise_ATS\\Test_classification_report.txt",
+        "Train_classification_report": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_samplewise_ATS\\Train_classification_report.txt",
+        "training_metrics": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_samplewise_ATS\\training_metrics.txt",
+        "detailed_metrics": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_samplewise_ATS\\detailed_metrics.txt"
+    },
+    "classwise_results": {
+        "train_losses": [
+            1.023481234908104,
+            0.7759421467781067,
+            0.8013928979635239,
+            0.7806680202484131,
+            0.7527984529733658
+        ],
+        "train_accuracies": [
+            40.88541603088379,
+            65.625,
+            74.21875,
+            61.45833301544189,
+            67.96875
+        ],
+        "train_top1_accuracies": [
+            40.88541603088379,
+            65.625,
+            74.21875,
+            61.45833301544189,
+            67.96875
+        ],
+        "train_top3_accuracies": [
+            78.38541603088379,
+            97.65625,
+            91.92708206176758,
+            94.01041603088379,
+            97.65625
+        ],
+        "val_losses": [
+            1.3844552040100098,
+            1.378544569015503,
+            1.3815860748291016,
+            1.4017452796300252,
+            1.3721979061762493
+        ],
+        "val_accuracies": [
+            18.75,
+            43.75,
+            18.75,
+            18.75,
+            19.791666666666668
+        ],
+        "val_top1_accuracies": [
+            18.75,
+            43.75,
+            18.75,
+            18.75,
+            19.791666666666668
+        ],
+        "val_top3_accuracies": [
+            81.25,
+            81.25,
+            81.25,
+            81.25,
+            81.25
+        ],
+        "test_loss": 1.4244700074195862,
+        "test_top1_accuracy": 14.0625,
+        "test_top3_accuracy": 85.9375,
+        "training_time": 513.5754970000125,
+        "best_epoch": 4,
+        "best_val_loss": 1.3721979061762493,
+        "loss_curve": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_classwise_ATS\\loss_curve.png",
+        "accuracy_curve": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_classwise_ATS\\accuracy_curve.png",
+        "top1_top3_comparison": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_classwise_ATS\\top1_top3_comparison.png",
+        "Test_confusion_matrix": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_classwise_ATS\\Test_confusion_matrix.png",
+        "Train_confusion_matrix": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_classwise_ATS\\Train_confusion_matrix.png",
+        "Test_classification_report": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_classwise_ATS\\Test_classification_report.txt",
+        "Train_classification_report": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_classwise_ATS\\Train_classification_report.txt",
+        "training_metrics": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_classwise_ATS\\training_metrics.txt",
+        "detailed_metrics": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_classwise_ATS\\detailed_metrics.txt"
+    },
+    "learnable_results": {
+        "train_losses": [
+            1.0388670563697815,
+            0.7693784087896347,
+            0.7191550731658936,
+            0.7925652116537094,
+            0.8321196436882019
+        ],
+        "train_accuracies": [
+            38.802083015441895,
+            70.3125,
+            69.53125,
+            64.0625,
+            65.3645830154419
+        ],
+        "train_top1_accuracies": [
+            38.802083015441895,
+            70.3125,
+            69.53125,
+            64.0625,
+            65.3645830154419
+        ],
+        "train_top3_accuracies": [
+            85.41666603088379,
+            94.53125,
+            94.79166603088379,
+            90.10416603088379,
+            92.1875
+        ],
+        "val_losses": [
+            1.3812625010808308,
+            1.3826355536778767,
+            1.3928704261779785,
+            1.395464301109314,
+            1.4091553688049316
+        ],
+        "val_accuracies": [
+            43.75,
+            18.75,
+            18.75,
+            17.708333333333332,
+            18.75
+        ],
+        "val_top1_accuracies": [
+            43.75,
+            18.75,
+            18.75,
+            17.708333333333332,
+            18.75
+        ],
+        "val_top3_accuracies": [
+            81.25,
+            81.25,
+            81.25,
+            81.25,
+            81.25
+        ],
+        "test_loss": 1.4216933846473694,
+        "test_top1_accuracy": 14.0625,
+        "test_top3_accuracy": 85.9375,
+        "training_time": 619.1705576998647,
+        "best_epoch": 0,
+        "best_val_loss": 1.3812625010808308,
+        "loss_curve": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_learnable_ATS\\loss_curve.png",
+        "accuracy_curve": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_learnable_ATS\\accuracy_curve.png",
+        "top1_top3_comparison": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_learnable_ATS\\top1_top3_comparison.png",
+        "Test_confusion_matrix": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_learnable_ATS\\Test_confusion_matrix.png",
+        "Train_confusion_matrix": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_learnable_ATS\\Train_confusion_matrix.png",
+        "Test_classification_report": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_learnable_ATS\\Test_classification_report.txt",
+        "Train_classification_report": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_learnable_ATS\\Train_classification_report.txt",
+        "training_metrics": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_learnable_ATS\\training_metrics.txt",
+        "detailed_metrics": "Densenet256_Densenet110_Multi_ATS_KD\\Results\\student_learnable_ATS\\detailed_metrics.txt"
+    }
+}

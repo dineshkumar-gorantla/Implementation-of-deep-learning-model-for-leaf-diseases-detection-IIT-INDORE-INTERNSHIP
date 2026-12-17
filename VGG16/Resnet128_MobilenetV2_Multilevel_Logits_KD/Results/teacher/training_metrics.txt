@@ -1,0 +1,217 @@
+================================================================================
+TRAINING METRICS SUMMARY
+================================================================================
+
+Total Training Time: 00:03:56
+Total Epochs: 5
+
+Epoch 1
+--------------------------------------------------------------------------------
+Train metrics:
+  loss                        : 1.503141
+  accuracy                    : 0.252604
+  top1_accuracy               : 0.252604
+  top3_accuracy               : 0.770833
+  precision_micro             : 0.222222
+  precision_macro             : 0.220744
+  precision_weighted          : 0.220744
+  recall_micro                : 0.222222
+  recall_macro                : 0.222222
+  recall_weighted             : 0.222222
+  f1_micro                    : 0.222222
+  f1_macro                    : 0.219003
+  f1_weighted                 : 0.219003
+  auc_micro                   : 0.536380
+  auc_macro                   : 0.540809
+  auc_weighted                : 0.540809
+
+Validation metrics:
+  loss                        : 1.370413
+  accuracy                    : 0.187500
+  top1_accuracy               : 0.187500
+  top3_accuracy               : 0.812500
+  precision_micro             : 0.250000
+  precision_macro             : 0.062500
+  precision_weighted          : 0.062500
+  recall_micro                : 0.250000
+  recall_macro                : 0.250000
+  recall_weighted             : 0.250000
+  f1_micro                    : 0.250000
+  f1_macro                    : 0.100000
+  f1_weighted                 : 0.100000
+  auc_micro                   : 0.494985
+  auc_macro                   : 0.479938
+  auc_weighted                : 0.479938
+
+Epoch 2
+--------------------------------------------------------------------------------
+Train metrics:
+  loss                        : 1.524712
+  accuracy                    : 0.260417
+  top1_accuracy               : 0.260417
+  top3_accuracy               : 0.705729
+  precision_micro             : 0.277778
+  precision_macro             : 0.313064
+  precision_weighted          : 0.313064
+  recall_micro                : 0.277778
+  recall_macro                : 0.277778
+  recall_weighted             : 0.277778
+  f1_micro                    : 0.277778
+  f1_macro                    : 0.281515
+  f1_weighted                 : 0.281515
+  auc_micro                   : 0.526092
+  auc_macro                   : 0.529378
+  auc_weighted                : 0.529378
+
+Validation metrics:
+  loss                        : 1.391316
+  accuracy                    : 0.187500
+  top1_accuracy               : 0.187500
+  top3_accuracy               : 0.812500
+  precision_micro             : 0.250000
+  precision_macro             : 0.062500
+  precision_weighted          : 0.062500
+  recall_micro                : 0.250000
+  recall_macro                : 0.250000
+  recall_weighted             : 0.250000
+  f1_micro                    : 0.250000
+  f1_macro                    : 0.100000
+  f1_weighted                 : 0.100000
+  auc_micro                   : 0.502572
+  auc_macro                   : 0.510288
+  auc_weighted                : 0.510288
+
+Epoch 3
+--------------------------------------------------------------------------------
+Train metrics:
+  loss                        : 1.601703
+  accuracy                    : 0.283854
+  top1_accuracy               : 0.283854
+  top3_accuracy               : 0.799479
+  precision_micro             : 0.305556
+  precision_macro             : 0.326750
+  precision_weighted          : 0.326750
+  recall_micro                : 0.305556
+  recall_macro                : 0.305556
+  recall_weighted             : 0.305556
+  f1_micro                    : 0.305556
+  f1_macro                    : 0.291915
+  f1_weighted                 : 0.291915
+  auc_micro                   : 0.552012
+  auc_macro                   : 0.554298
+  auc_weighted                : 0.554298
+
+Validation metrics:
+  loss                        : 1.406920
+  accuracy                    : 0.187500
+  top1_accuracy               : 0.187500
+  top3_accuracy               : 0.812500
+  precision_micro             : 0.250000
+  precision_macro             : 0.062500
+  precision_weighted          : 0.062500
+  recall_micro                : 0.250000
+  recall_macro                : 0.250000
+  recall_weighted             : 0.250000
+  f1_micro                    : 0.250000
+  f1_macro                    : 0.100000
+  f1_weighted                 : 0.100000
+  auc_micro                   : 0.497364
+  auc_macro                   : 0.489455
+  auc_weighted                : 0.489455
+
+Epoch 4
+--------------------------------------------------------------------------------
+Train metrics:
+  loss                        : 1.572247
+  accuracy                    : 0.346354
+  top1_accuracy               : 0.346354
+  top3_accuracy               : 0.739583
+  precision_micro             : 0.333333
+  precision_macro             : 0.255892
+  precision_weighted          : 0.255892
+  recall_micro                : 0.333333
+  recall_macro                : 0.333333
+  recall_weighted             : 0.333333
+  f1_micro                    : 0.333333
+  f1_macro                    : 0.286574
+  f1_weighted                 : 0.286574
+  auc_micro                   : 0.535294
+  auc_macro                   : 0.541724
+  auc_weighted                : 0.541724
+
+Validation metrics:
+  loss                        : 1.379690
+  accuracy                    : 0.437500
+  top1_accuracy               : 0.437500
+  top3_accuracy               : 0.812500
+  precision_micro             : 0.250000
+  precision_macro             : 0.062500
+  precision_weighted          : 0.062500
+  recall_micro                : 0.250000
+  recall_macro                : 0.250000
+  recall_weighted             : 0.250000
+  f1_micro                    : 0.250000
+  f1_macro                    : 0.100000
+  f1_weighted                 : 0.100000
+  auc_micro                   : 0.509388
+  auc_macro                   : 0.537551
+  auc_weighted                : 0.537551
+
+Epoch 5
+--------------------------------------------------------------------------------
+Train metrics:
+  loss                        : 1.583662
+  accuracy                    : 0.278646
+  top1_accuracy               : 0.278646
+  top3_accuracy               : 0.776042
+  precision_micro             : 0.268519
+  precision_macro             : 0.264479
+  precision_weighted          : 0.264479
+  recall_micro                : 0.268519
+  recall_macro                : 0.268519
+  recall_weighted             : 0.268519
+  f1_micro                    : 0.268519
+  f1_macro                    : 0.259349
+  f1_weighted                 : 0.259349
+  auc_micro                   : 0.521748
+  auc_macro                   : 0.519090
+  auc_weighted                : 0.519090
+
+Validation metrics:
+  loss                        : 1.382763
+  accuracy                    : 0.437500
+  top1_accuracy               : 0.437500
+  top3_accuracy               : 0.812500
+  precision_micro             : 0.250000
+  precision_macro             : 0.062500
+  precision_weighted          : 0.062500
+  recall_micro                : 0.250000
+  recall_macro                : 0.250000
+  recall_weighted             : 0.250000
+  f1_micro                    : 0.250000
+  f1_macro                    : 0.100000
+  f1_weighted                 : 0.100000
+  auc_micro                   : 0.510867
+  auc_macro                   : 0.543467
+  auc_weighted                : 0.543467
+
+
+================================================================================
+FINAL TEST METRICS
+================================================================================
+  loss                        : 1.225062
+  accuracy                    : 0.578125
+  top1_accuracy               : 0.578125
+  top3_accuracy               : 0.859375
+  precision_micro             : 0.250000
+  precision_macro             : 0.062500
+  precision_weighted          : 0.062500
+  recall_micro                : 0.250000
+  recall_macro                : 0.250000
+  recall_weighted             : 0.250000
+  f1_micro                    : 0.250000
+  f1_macro                    : 0.100000
+  f1_weighted                 : 0.100000
+  auc_micro                   : 0.520576
+  auc_macro                   : 0.582305
+  auc_weighted                : 0.582305

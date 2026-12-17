@@ -1,0 +1,78 @@
+{
+    "train_losses": [
+        1.0742165446281433,
+        1.0464646816253662,
+        1.0580357015132904,
+        1.0347671210765839,
+        1.049734503030777
+    ],
+    "train_accuracies": [
+        26.302083015441895,
+        27.34375,
+        27.34375,
+        31.510416030883786,
+        30.46875
+    ],
+    "train_top1_accuracies": [
+        26.302083015441895,
+        27.34375,
+        27.34375,
+        31.510416030883786,
+        30.46875
+    ],
+    "train_top3_accuracies": [
+        73.17708206176758,
+        72.39583206176758,
+        79.6875,
+        79.16666603088379,
+        81.51041603088379
+    ],
+    "val_losses": [
+        1.3852390050888062,
+        1.3873494863510132,
+        1.3871702353159587,
+        1.3871668577194214,
+        1.3881822029749553
+    ],
+    "val_accuracies": [
+        18.75,
+        18.75,
+        18.75,
+        18.75,
+        18.75
+    ],
+    "val_top1_accuracies": [
+        18.75,
+        18.75,
+        18.75,
+        18.75,
+        18.75
+    ],
+    "val_top3_accuracies": [
+        81.25,
+        81.25,
+        81.25,
+        81.25,
+        81.25
+    ],
+    "best_epoch": 0,
+    "best_val_loss": 1.3852390050888062,
+    "test_loss": 1.388879120349884,
+    "test_top1_accuracy": 14.0625,
+    "test_top3_accuracy": 85.9375,
+    "training_time": 198.5014943999704,
+    "testing_time": 1.3214349000481889,
+    "plots": {
+        "loss_curve": "Save_dir_resnet110_effb1_KD\\Results\\student2\\loss_curve.png",
+        "accuracy_curve": "Save_dir_resnet110_effb1_KD\\Results\\student2\\accuracy_curve.png",
+        "top1_top3_comparison": "Save_dir_resnet110_effb1_KD\\Results\\student2\\top1_top3_comparison.png",
+        "Test_confusion_matrix": "Save_dir_resnet110_effb1_KD\\Results\\student2\\Test_confusion_matrix.png",
+        "Train_confusion_matrix": "Save_dir_resnet110_effb1_KD\\Results\\student2\\Train_confusion_matrix.png"
+    },
+    "reports": {
+        "Test_classification_report": "Save_dir_resnet110_effb1_KD\\Results\\student2\\Test_classification_report.txt",
+        "Train_classification_report": "Save_dir_resnet110_effb1_KD\\Results\\student2\\Train_classification_report.txt",
+        "training_metrics": "Save_dir_resnet110_effb1_KD\\Results\\student2\\training_metrics.txt",
+        "detailed_metrics": "Save_dir_resnet110_effb1_KD\\Results\\student2\\detailed_metrics.txt"
+    }
+}

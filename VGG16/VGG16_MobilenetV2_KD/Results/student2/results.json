@@ -1,0 +1,78 @@
+{
+    "train_losses": [
+        1.061800479888916,
+        1.031483381986618,
+        1.0013209134340286,
+        1.0505409091711044,
+        1.0368733704090118
+    ],
+    "train_accuracies": [
+        20.572916507720947,
+        26.822916507720944,
+        37.239583015441895,
+        22.395833253860474,
+        33.333333015441895
+    ],
+    "train_top1_accuracies": [
+        20.572916507720947,
+        26.822916507720944,
+        37.239583015441895,
+        22.395833253860474,
+        33.333333015441895
+    ],
+    "train_top3_accuracies": [
+        71.875,
+        85.41666603088379,
+        82.55208206176758,
+        78.38541603088379,
+        79.16666603088379
+    ],
+    "val_losses": [
+        1.3975037733713787,
+        1.4007823467254639,
+        1.3990919192632039,
+        1.4004747072855632,
+        1.4041714668273926
+    ],
+    "val_accuracies": [
+        18.75,
+        18.75,
+        18.75,
+        18.75,
+        18.75
+    ],
+    "val_top1_accuracies": [
+        18.75,
+        18.75,
+        18.75,
+        18.75,
+        18.75
+    ],
+    "val_top3_accuracies": [
+        56.25,
+        56.25,
+        81.25,
+        81.25,
+        81.25
+    ],
+    "best_epoch": 0,
+    "best_val_loss": 1.3975037733713787,
+    "test_loss": 1.4042018055915833,
+    "test_top1_accuracy": 14.0625,
+    "test_top3_accuracy": 85.9375,
+    "training_time": 117.43612530000973,
+    "testing_time": 0.8237642000894994,
+    "plots": {
+        "loss_curve": "VGG16_MobilenetV2_KD\\Results\\student2\\loss_curve.png",
+        "accuracy_curve": "VGG16_MobilenetV2_KD\\Results\\student2\\accuracy_curve.png",
+        "top1_top3_comparison": "VGG16_MobilenetV2_KD\\Results\\student2\\top1_top3_comparison.png",
+        "Test_confusion_matrix": "VGG16_MobilenetV2_KD\\Results\\student2\\Test_confusion_matrix.png",
+        "Train_confusion_matrix": "VGG16_MobilenetV2_KD\\Results\\student2\\Train_confusion_matrix.png"
+    },
+    "reports": {
+        "Test_classification_report": "VGG16_MobilenetV2_KD\\Results\\student2\\Test_classification_report.txt",
+        "Train_classification_report": "VGG16_MobilenetV2_KD\\Results\\student2\\Train_classification_report.txt",
+        "training_metrics": "VGG16_MobilenetV2_KD\\Results\\student2\\training_metrics.txt",
+        "detailed_metrics": "VGG16_MobilenetV2_KD\\Results\\student2\\detailed_metrics.txt"
+    }
+}

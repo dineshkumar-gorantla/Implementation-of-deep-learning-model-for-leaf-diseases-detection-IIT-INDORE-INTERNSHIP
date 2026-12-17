@@ -1,0 +1,96 @@
+================================================================================
+DETAILED METRICS SUMMARY
+================================================================================
+
+TRAINING TIME
+--------------------------------------------------------------------------------
+Total Training Time (formatted): 00:17:33
+Total Training Time (seconds): 1053.7816
+Total Epochs: 5
+
+FINAL TRAIN METRICS
+--------------------------------------------------------------------------------
+loss                         : 1.512391
+accuracy                     : 0.283854
+top1_accuracy                : 0.283854
+top3_accuracy                : 0.778646
+precision_micro              : 0.259259
+precision_macro              : 0.250298
+precision_weighted           : 0.250298
+recall_micro                 : 0.259259
+recall_macro                 : 0.259259
+recall_weighted              : 0.259259
+f1_micro                     : 0.259259
+f1_macro                     : 0.252948
+f1_weighted                  : 0.252948
+auc_micro                    : 0.496371
+auc_macro                    : 0.499543
+auc_weighted                 : 0.499543
+
+BEST VALIDATION METRICS
+--------------------------------------------------------------------------------
+loss                         : 4.679577
+accuracy                     : 0.437500
+top1_accuracy                : 0.437500
+top3_accuracy                : 0.812500
+precision_micro              : 0.250000
+precision_macro              : 0.062500
+precision_weighted           : 0.062500
+recall_micro                 : 0.250000
+recall_macro                 : 0.250000
+recall_weighted              : 0.250000
+f1_micro                     : 0.250000
+f1_macro                     : 0.100000
+f1_weighted                  : 0.100000
+auc_micro                    : 0.476273
+auc_macro                    : 0.442644
+auc_weighted                 : 0.442644
+
+TEST METRICS
+--------------------------------------------------------------------------------
+loss                         : 1.479153
+accuracy                     : 0.156250
+top1_accuracy                : 0.156250
+top3_accuracy                : 0.437500
+precision_micro              : 0.277778
+precision_macro              : 0.201709
+precision_weighted           : 0.201709
+recall_micro                 : 0.277778
+recall_macro                 : 0.277778
+recall_weighted              : 0.277778
+f1_micro                     : 0.277778
+f1_macro                     : 0.223425
+f1_weighted                  : 0.223425
+auc_micro                    : 0.541409
+auc_macro                    : 0.574074
+auc_weighted                 : 0.574074
+
+================================================================================
+TRAIN CLASSIFICATION REPORT
+================================================================================
+
+                     precision    recall  f1-score   support
+
+  Grape___Black_rot     0.3333    0.0370    0.0667        27
+       Grape___Esca     0.3519    0.7037    0.4691        27
+Grape___Leaf_blight     0.3529    0.6667    0.4615        27
+    Grape___healthy     0.0000    0.0000    0.0000        27
+
+           accuracy                         0.3519       108
+          macro avg     0.2595    0.3519    0.2493       108
+       weighted avg     0.2595    0.3519    0.2493       108
+
+================================================================================
+TEST CLASSIFICATION REPORT
+================================================================================
+
+                     precision    recall  f1-score   support
+
+  Grape___Black_rot     0.0000    0.0000    0.0000         9
+       Grape___Esca     0.4000    0.6667    0.5000         9
+Grape___Leaf_blight     0.3333    0.6667    0.4444         9
+    Grape___healthy     0.0000    0.0000    0.0000         9
+
+           accuracy                         0.3333        36
+          macro avg     0.1833    0.3333    0.2361        36
+       weighted avg     0.1833    0.3333    0.2361        36

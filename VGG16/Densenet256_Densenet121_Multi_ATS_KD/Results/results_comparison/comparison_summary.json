@@ -1,0 +1,28 @@
+[
+    {
+        "model": "Teacher_DenseNet256",
+        "type": "teacher",
+        "train_time_sec": 533.2983844000846
+    },
+    {
+        "model": "Student_DenseNet121_samplewise_ATS",
+        "type": "student_samplewise",
+        "train_time_sec": 407.94903749995865,
+        "test_top1": 14.0625,
+        "test_top3": 85.9375
+    },
+    {
+        "model": "Student_DenseNet121_classwise_ATS",
+        "type": "student_classwise",
+        "train_time_sec": 358.24091710010543,
+        "test_top1": 14.0625,
+        "test_top3": 42.1875
+    },
+    {
+        "model": "Student_DenseNet121_learnable_ATS",
+        "type": "student_learnable",
+        "train_time_sec": 372.80302640004084,
+        "test_top1": 57.8125,
+        "test_top3": 85.9375
+    }
+]

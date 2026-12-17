@@ -1,0 +1,77 @@
+{
+    "train_losses": [
+        1.0528427958488464,
+        1.0075345039367676,
+        1.0121406614780426,
+        0.9998327344655991,
+        0.9974540174007416
+    ],
+    "train_accuracies": [
+        29.947916030883786,
+        32.8125,
+        38.28125,
+        37.239583015441895,
+        37.239583015441895
+    ],
+    "train_top1_accuracies": [
+        29.947916030883786,
+        32.8125,
+        38.28125,
+        37.239583015441895,
+        37.239583015441895
+    ],
+    "train_top3_accuracies": [
+        79.16666603088379,
+        86.71875,
+        85.41666603088379,
+        84.375,
+        87.23958206176758
+    ],
+    "val_losses": [
+        1.3864841063817341,
+        1.3769443035125732,
+        1.3632132609685261,
+        1.347137490908305,
+        1.3377457857131958
+    ],
+    "val_accuracies": [
+        18.75,
+        43.75,
+        43.75,
+        43.75,
+        43.75
+    ],
+    "val_top1_accuracies": [
+        18.75,
+        43.75,
+        43.75,
+        43.75,
+        43.75
+    ],
+    "val_top3_accuracies": [
+        81.25,
+        81.25,
+        81.25,
+        81.25,
+        81.25
+    ],
+    "test_loss": 1.2927350997924805,
+    "test_top1_accuracy": 57.8125,
+    "test_top3_accuracy": 85.9375,
+    "training_time": 133.93415400001686,
+    "best_epoch": 4,
+    "best_val_loss": 1.3377457857131958,
+    "plots": {
+        "loss_curve": "VGG16_MobilenetV2_Multi_ATS_KD\\Results\\student_learnable_ATS\\loss_curve.png",
+        "accuracy_curve": "VGG16_MobilenetV2_Multi_ATS_KD\\Results\\student_learnable_ATS\\accuracy_curve.png",
+        "top1_top3_comparison": "VGG16_MobilenetV2_Multi_ATS_KD\\Results\\student_learnable_ATS\\top1_top3_comparison.png",
+        "Test_confusion_matrix": "VGG16_MobilenetV2_Multi_ATS_KD\\Results\\student_learnable_ATS\\Test_confusion_matrix.png",
+        "Train_confusion_matrix": "VGG16_MobilenetV2_Multi_ATS_KD\\Results\\student_learnable_ATS\\Train_confusion_matrix.png"
+    },
+    "reports": {
+        "Test_classification_report": "VGG16_MobilenetV2_Multi_ATS_KD\\Results\\student_learnable_ATS\\Test_classification_report.txt",
+        "Train_classification_report": "VGG16_MobilenetV2_Multi_ATS_KD\\Results\\student_learnable_ATS\\Train_classification_report.txt",
+        "training_metrics": "VGG16_MobilenetV2_Multi_ATS_KD\\Results\\student_learnable_ATS\\training_metrics.txt",
+        "detailed_metrics": "VGG16_MobilenetV2_Multi_ATS_KD\\Results\\student_learnable_ATS\\detailed_metrics.txt"
+    }
+}

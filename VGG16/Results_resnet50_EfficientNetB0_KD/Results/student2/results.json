@@ -1,0 +1,78 @@
+{
+    "train_losses": [
+        1.1253408193588257,
+        1.075819492340088,
+        1.0836359858512878,
+        1.0700983703136444,
+        1.099611222743988
+    ],
+    "train_accuracies": [
+        28.125,
+        32.29166603088379,
+        26.5625,
+        30.729166507720944,
+        22.135416507720947
+    ],
+    "train_top1_accuracies": [
+        28.125,
+        32.29166603088379,
+        26.5625,
+        30.729166507720944,
+        22.135416507720947
+    ],
+    "train_top3_accuracies": [
+        75.0,
+        79.16666603088379,
+        80.98958206176758,
+        77.86458206176758,
+        71.35416603088379
+    ],
+    "val_losses": [
+        1.383350412050883,
+        1.3779795169830322,
+        1.3735709190368652,
+        1.3707895278930664,
+        1.370658318201701
+    ],
+    "val_accuracies": [
+        18.75,
+        43.75,
+        43.75,
+        43.75,
+        43.75
+    ],
+    "val_top1_accuracies": [
+        18.75,
+        43.75,
+        43.75,
+        43.75,
+        43.75
+    ],
+    "val_top3_accuracies": [
+        81.25,
+        81.25,
+        81.25,
+        81.25,
+        81.25
+    ],
+    "best_epoch": 4,
+    "best_val_loss": 1.370658318201701,
+    "test_loss": 1.3571211099624634,
+    "test_top1_accuracy": 57.8125,
+    "test_top3_accuracy": 85.9375,
+    "training_time": 98.87012049974874,
+    "testing_time": 1.0381553997285664,
+    "plots": {
+        "loss_curve": "Results_resnet50_EfficientNetB0_KD\\Results\\student2\\loss_curve.png",
+        "accuracy_curve": "Results_resnet50_EfficientNetB0_KD\\Results\\student2\\accuracy_curve.png",
+        "top1_top3_comparison": "Results_resnet50_EfficientNetB0_KD\\Results\\student2\\top1_top3_comparison.png",
+        "Test_confusion_matrix": "Results_resnet50_EfficientNetB0_KD\\Results\\student2\\Test_confusion_matrix.png",
+        "Train_confusion_matrix": "Results_resnet50_EfficientNetB0_KD\\Results\\student2\\Train_confusion_matrix.png"
+    },
+    "reports": {
+        "Test_classification_report": "Results_resnet50_EfficientNetB0_KD\\Results\\student2\\Test_classification_report.txt",
+        "Train_classification_report": "Results_resnet50_EfficientNetB0_KD\\Results\\student2\\Train_classification_report.txt",
+        "training_metrics": "Results_resnet50_EfficientNetB0_KD\\Results\\student2\\training_metrics.txt",
+        "detailed_metrics": "Results_resnet50_EfficientNetB0_KD\\Results\\student2\\detailed_metrics.json"
+    }
+}

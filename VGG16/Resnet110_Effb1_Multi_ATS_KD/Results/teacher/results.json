@@ -1,0 +1,75 @@
+{
+    "train_losses": [
+        1.5513810515403748,
+        1.470294564962387,
+        1.4108768701553345,
+        1.3899702727794647,
+        1.3220660388469696
+    ],
+    "train_accuracies": [
+        22.65625,
+        23.697916507720947,
+        38.802083015441895,
+        34.895833015441895,
+        34.63541650772095
+    ],
+    "train_top1_accuracies": [
+        22.65625,
+        23.697916507720947,
+        38.802083015441895,
+        34.895833015441895,
+        34.63541650772095
+    ],
+    "train_top3_accuracies": [
+        71.35416603088379,
+        76.82291603088379,
+        82.03125,
+        81.25,
+        84.63541603088379
+    ],
+    "val_losses": [
+        17.86929162343343,
+        2.4305123885472617,
+        1.6178516546885173,
+        1.4370696942011516,
+        1.3238721291224163
+    ],
+    "val_accuracies": [
+        18.75,
+        18.75,
+        19.791666666666668,
+        26.041666666666668,
+        46.875
+    ],
+    "val_top1_accuracies": [
+        18.75,
+        18.75,
+        19.791666666666668,
+        26.041666666666668,
+        46.875
+    ],
+    "val_top3_accuracies": [
+        81.25,
+        81.25,
+        56.25,
+        69.79166666666667,
+        82.29166666666667
+    ],
+    "test_loss": 1.3989505767822266,
+    "test_top1_accuracy": 37.5,
+    "test_top3_accuracy": 85.9375,
+    "training_time": 924.3956541999942,
+    "plots": {
+        "loss_curve": "Resnet110_Effb1_Multi_ATS_KD\\Results\\teacher\\loss_curve.png",
+        "accuracy_curve": "Resnet110_Effb1_Multi_ATS_KD\\Results\\teacher\\accuracy_curve.png",
+        "top1_top3_comparison": "Resnet110_Effb1_Multi_ATS_KD\\Results\\teacher\\top1_top3_comparison.png",
+        "Test_confusion_matrix": "Resnet110_Effb1_Multi_ATS_KD\\Results\\teacher\\Test_confusion_matrix.png",
+        "Train_confusion_matrix": "Resnet110_Effb1_Multi_ATS_KD\\Results\\teacher\\Train_confusion_matrix.png"
+    },
+    "reports": {
+        "Test_classification_report": "Resnet110_Effb1_Multi_ATS_KD\\Results\\teacher\\Test_classification_report.txt",
+        "Train_classification_report": "Resnet110_Effb1_Multi_ATS_KD\\Results\\teacher\\Train_classification_report.txt",
+        "training_metrics": "Resnet110_Effb1_Multi_ATS_KD\\Results\\teacher\\training_metrics.txt",
+        "detailed_metrics": "Resnet110_Effb1_Multi_ATS_KD\\Results\\teacher\\detailed_metrics.txt"
+    }
+}

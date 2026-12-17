@@ -1,0 +1,41 @@
+Resnet110_Effb1_Multi_ATS_KD/Results/
++-- teacher/
+¦   +-- best_model.pth
+¦   +-- Teacher_model.pth
+¦   +-- model_summary_teacher.txt
+¦   +-- confusion matrices
+¦   +-- classification reports
+¦   +-- training metrics
+¦
++-- student1_samplewise_ATS/
+¦   +-- best_model.pth
+¦   +-- student1_samplewise.pth
+¦   +-- model_summary_student1.txt
+¦   +-- confusion matrices
+¦   +-- classification reports
+¦   +-- training metrics
+¦
++-- student2_classwise_ATS/
+¦   +-- best_model.pth
+¦   +-- student2_classwise.pth
+¦   +-- model_summary_student2.txt
+¦   +-- confusion matrices
+¦   +-- classification reports
+¦   +-- training metrics
+¦
++-- student3_learnable_ATS/
+¦   +-- best_model.pth
+¦   +-- best_temp_module.pth
+¦   +-- student3_learnable.pth
+¦   +-- model_summary_student3.txt
+¦   +-- confusion matrices
+¦   +-- classification reports
+¦   +-- training metrics
+¦
++-- results_comparison/
+¦   +-- (additional comparison files)
+¦
++-- comparison_report/
+    +-- model_comparison.csv
+    +-- complete_results.json
+    +-- experiment_report.txt

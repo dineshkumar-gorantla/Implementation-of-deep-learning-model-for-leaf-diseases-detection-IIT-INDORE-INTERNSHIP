@@ -1,0 +1,84 @@
+Densenet256_Densenet110_Multi_ATS_KD
+------------------------------------
+
+Files in this folder:
+- Densenet256_Densenet110_Multi_ATS_KD/data_setup.py
+- Densenet256_Densenet110_Multi_ATS_KD/engine.py
+- Densenet256_Densenet110_Multi_ATS_KD/KD_engine.py
+- Densenet256_Densenet110_Multi_ATS_KD/utils.py
+- Densenet256_Densenet110_Multi_ATS_KD/model_builder.py
+- Densenet256_Densenet110_Multi_ATS_KD/experiment.py
+- Densenet256_Densenet110_Multi_ATS_KD/directory_structure.txt
+
+Experiment results are saved under:
+
+- Densenet256_Densenet110_Multi_ATS_KD/Results/teacher/
+  - best_model.pth
+  - Teacher_model.pth
+  - model_summary_teacher.txt
+  - loss_curve.png
+  - accuracy_curve.png
+  - top1_top3_comparison.png
+  - Train_confusion_matrix.png
+  - Test_confusion_matrix.png
+  - Train_classification_report.txt
+  - Test_classification_report.txt
+  - training_metrics.txt
+  - detailed_metrics.txt
+  - results.json
+
+- Densenet256_Densenet110_Multi_ATS_KD/Results/student_samplewise_ATS/
+  - best_model.pth
+  - student_samplewise.pth
+  - model_summary_student_samplewise.txt
+  - loss_curve.png
+  - accuracy_curve.png
+  - top1_top3_comparison.png
+  - Train_confusion_matrix.png
+  - Test_confusion_matrix.png
+  - Train_classification_report.txt
+  - Test_classification_report.txt
+  - training_metrics.txt
+  - detailed_metrics.txt
+  - results.json
+  - temperature_history.json
+
+- Densenet256_Densenet110_Multi_ATS_KD/Results/student_classwise_ATS/
+  - best_model.pth
+  - student_classwise.pth
+  - model_summary_student_classwise.txt
+  - loss_curve.png
+  - accuracy_curve.png
+  - top1_top3_comparison.png
+  - Train_confusion_matrix.png
+  - Test_confusion_matrix.png
+  - Train_classification_report.txt
+  - Test_classification_report.txt
+  - training_metrics.txt
+  - detailed_metrics.txt
+  - results.json
+  - temperature_history.json
+
+- Densenet256_Densenet110_Multi_ATS_KD/Results/student_learnable_ATS/
+  - best_model.pth
+  - best_temp_module.pth
+  - student_learnable.pth
+  - model_summary_student_learnable.txt
+  - loss_curve.png
+  - accuracy_curve.png
+  - top1_top3_comparison.png
+  - Train_confusion_matrix.png
+  - Test_confusion_matrix.png
+  - Train_classification_report.txt
+  - Test_classification_report.txt
+  - training_metrics.txt
+  - detailed_metrics.txt
+  - results.json
+  - temperature_history.json
+
+- Densenet256_Densenet110_Multi_ATS_KD/Results/results_comparison/
+  - comparison_summary.csv
+  - comparison_summary.json
+
+- Densenet256_Densenet110_Multi_ATS_KD/Results/comparison_report/
+  - comparison_report.txt

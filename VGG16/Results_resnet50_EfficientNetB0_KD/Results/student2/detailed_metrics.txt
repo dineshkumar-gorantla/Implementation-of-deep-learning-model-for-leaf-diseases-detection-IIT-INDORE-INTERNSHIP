@@ -1,0 +1,75 @@
+================================================================================
+DETAILED METRICS SUMMARY
+================================================================================
+
+TRAINING TIME
+--------------------------------------------------------------------------------
+Total Training Time (formatted): 00:01:38
+Total Training Time (seconds): 98.8701
+Total Epochs: 5
+
+FINAL TRAIN METRICS
+--------------------------------------------------------------------------------
+loss                        : 1.099611
+accuracy                    : 0.221354
+top1_accuracy               : 0.221354
+top3_accuracy               : 0.713542
+precision_micro             : 0.231481
+precision_macro             : 0.221920
+precision_weighted          : 0.221920
+recall_micro                : 0.231481
+recall_macro                : 0.231481
+recall_weighted             : 0.231481
+f1_micro                    : 0.231481
+f1_macro                    : 0.180826
+f1_weighted                 : 0.180826
+auc_micro                   : 0.495428
+auc_macro                   : 0.498857
+auc_weighted                : 0.498857
+
+BEST VALIDATION METRICS
+--------------------------------------------------------------------------------
+loss                        : 1.377980
+accuracy                    : 0.437500
+top1_accuracy               : 0.437500
+top3_accuracy               : 0.812500
+precision_micro             : 0.250000
+precision_macro             : 0.062500
+precision_weighted          : 0.062500
+recall_micro                : 0.250000
+recall_macro                : 0.250000
+recall_weighted             : 0.250000
+f1_micro                    : 0.250000
+f1_macro                    : 0.100000
+f1_weighted                 : 0.100000
+auc_micro                   : 0.500000
+auc_macro                   : 0.500000
+auc_weighted                : 0.500000
+
+TEST METRICS
+--------------------------------------------------------------------------------
+loss                        : 1.357121
+accuracy                    : 0.578125
+top1_accuracy               : 0.578125
+top3_accuracy               : 0.859375
+precision_micro             : 0.250000
+precision_macro             : 0.062500
+precision_weighted          : 0.062500
+recall_micro                : 0.250000
+recall_macro                : 0.250000
+recall_weighted             : 0.250000
+f1_micro                    : 0.250000
+f1_macro                    : 0.100000
+f1_weighted                 : 0.100000
+auc_micro                   : 0.491898
+auc_macro                   : 0.467593
+auc_weighted                : 0.467593
+
+TRAIN CLASSIFICATION REPORT
+--------------------------------------------------------------------------------
+
+
+TEST CLASSIFICATION REPORT
+--------------------------------------------------------------------------------
+
+

@@ -1,0 +1,71 @@
+{
+    "train_losses": [
+        1.96465265750885,
+        1.9846430122852325,
+        1.3598143756389618,
+        1.7582851350307465,
+        1.455295741558075
+    ],
+    "train_accuracies": [
+        29.427083015441895,
+        23.697916507720947,
+        40.625,
+        24.479166507720947,
+        27.864583253860474
+    ],
+    "train_top1_accuracies": [
+        29.427083015441895,
+        23.697916507720947,
+        40.625,
+        24.479166507720947,
+        27.864583253860474
+    ],
+    "train_top3_accuracies": [
+        79.6875,
+        72.91666603088379,
+        80.20833206176758,
+        73.4375,
+        74.7395830154419
+    ],
+    "val_losses": [
+        1.3613491455713909,
+        1.456536849339803,
+        1.3828837474187214,
+        1.3666024605433147,
+        1.4705925385157268
+    ],
+    "val_accuracies": [
+        43.75,
+        18.75,
+        18.75,
+        18.75,
+        18.75
+    ],
+    "val_top1_accuracies": [
+        43.75,
+        18.75,
+        18.75,
+        18.75,
+        18.75
+    ],
+    "val_top3_accuracies": [
+        81.25,
+        56.25,
+        81.25,
+        81.25,
+        81.25
+    ],
+    "test_loss": 1.5127480030059814,
+    "test_top1_accuracy": 14.0625,
+    "test_top3_accuracy": 85.9375,
+    "training_time": 319.5568060001824,
+    "loss_curve": "VGG19_VGG10_Multi_ATS_KD\\Results\\teacher\\loss_curve.png",
+    "accuracy_curve": "VGG19_VGG10_Multi_ATS_KD\\Results\\teacher\\accuracy_curve.png",
+    "top1_top3_comparison": "VGG19_VGG10_Multi_ATS_KD\\Results\\teacher\\top1_top3_comparison.png",
+    "Test_confusion_matrix": "VGG19_VGG10_Multi_ATS_KD\\Results\\teacher\\Test_confusion_matrix.png",
+    "Train_confusion_matrix": "VGG19_VGG10_Multi_ATS_KD\\Results\\teacher\\Train_confusion_matrix.png",
+    "Test_classification_report": "VGG19_VGG10_Multi_ATS_KD\\Results\\teacher\\Test_classification_report.txt",
+    "Train_classification_report": "VGG19_VGG10_Multi_ATS_KD\\Results\\teacher\\Train_classification_report.txt",
+    "training_metrics": "VGG19_VGG10_Multi_ATS_KD\\Results\\teacher\\training_metrics.txt",
+    "detailed_metrics": "VGG19_VGG10_Multi_ATS_KD\\Results\\teacher\\detailed_metrics.txt"
+}

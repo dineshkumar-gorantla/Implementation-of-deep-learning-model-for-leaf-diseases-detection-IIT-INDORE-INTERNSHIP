@@ -1,0 +1,75 @@
+{
+    "train_losses": [
+        2.490135282278061,
+        1.8521976172924042,
+        1.6162987351417542,
+        1.2164550125598907,
+        1.4688758254051208
+    ],
+    "train_accuracies": [
+        21.614583015441895,
+        30.729166030883786,
+        21.09375,
+        42.96875,
+        35.41666603088379
+    ],
+    "train_top1_accuracies": [
+        21.614583015441895,
+        30.729166030883786,
+        21.09375,
+        42.96875,
+        35.41666603088379
+    ],
+    "train_top3_accuracies": [
+        71.35416603088379,
+        80.72916603088379,
+        83.07291603088379,
+        85.67708206176758,
+        86.45833206176758
+    ],
+    "val_losses": [
+        1.3747790654500325,
+        1.3959956169128418,
+        1.343637744585673,
+        1.3106156587600708,
+        1.398759166399638
+    ],
+    "val_accuracies": [
+        18.75,
+        18.75,
+        43.75,
+        43.75,
+        43.75
+    ],
+    "val_top1_accuracies": [
+        18.75,
+        18.75,
+        43.75,
+        43.75,
+        43.75
+    ],
+    "val_top3_accuracies": [
+        81.25,
+        81.25,
+        81.25,
+        81.25,
+        81.25
+    ],
+    "test_loss": 1.296007752418518,
+    "test_top1_accuracy": 57.8125,
+    "test_top3_accuracy": 85.9375,
+    "training_time": 750.6534685001243,
+    "plots": {
+        "loss_curve": "VGG19_VGG10_Efficient_Logits_KD\\Results\\teacher\\loss_curve.png",
+        "accuracy_curve": "VGG19_VGG10_Efficient_Logits_KD\\Results\\teacher\\accuracy_curve.png",
+        "top1_top3_comparison": "VGG19_VGG10_Efficient_Logits_KD\\Results\\teacher\\top1_top3_comparison.png",
+        "Test_confusion_matrix": "VGG19_VGG10_Efficient_Logits_KD\\Results\\teacher\\confusion_matrix_Test_confusion_matrix.png.png",
+        "Train_confusion_matrix": "VGG19_VGG10_Efficient_Logits_KD\\Results\\teacher\\confusion_matrix_Train_confusion_matrix.png.png"
+    },
+    "reports": {
+        "Test_classification_report": "VGG19_VGG10_Efficient_Logits_KD\\Results\\teacher\\classification_report_Test_classification_report.txt.txt",
+        "Train_classification_report": "VGG19_VGG10_Efficient_Logits_KD\\Results\\teacher\\classification_report_Train_classification_report.txt.txt",
+        "training_metrics": "VGG19_VGG10_Efficient_Logits_KD\\Results\\teacher\\training_metrics.txt",
+        "detailed_metrics": "VGG19_VGG10_Efficient_Logits_KD\\Results\\teacher\\detailed_metrics.json"
+    }
+}

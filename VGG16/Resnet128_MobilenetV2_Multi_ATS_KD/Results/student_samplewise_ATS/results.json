@@ -1,0 +1,77 @@
+{
+    "train_losses": [
+        1.070355236530304,
+        1.0628186166286469,
+        1.0472440719604492,
+        1.0212419033050537,
+        1.0595618188381195
+    ],
+    "train_accuracies": [
+        23.697916507720947,
+        27.34375,
+        34.895833015441895,
+        30.989583015441895,
+        34.895833015441895
+    ],
+    "train_top1_accuracies": [
+        23.697916507720947,
+        27.34375,
+        34.895833015441895,
+        30.989583015441895,
+        34.895833015441895
+    ],
+    "train_top3_accuracies": [
+        78.38541603088379,
+        76.30208206176758,
+        79.94791603088379,
+        84.63541603088379,
+        78.6458330154419
+    ],
+    "val_losses": [
+        1.380241870880127,
+        1.3646275599797566,
+        1.353713830312093,
+        1.349042296409607,
+        1.3506689071655273
+    ],
+    "val_accuracies": [
+        43.75,
+        43.75,
+        43.75,
+        43.75,
+        43.75
+    ],
+    "val_top1_accuracies": [
+        43.75,
+        43.75,
+        43.75,
+        43.75,
+        43.75
+    ],
+    "val_top3_accuracies": [
+        81.25,
+        81.25,
+        81.25,
+        81.25,
+        81.25
+    ],
+    "test_loss": 1.2992945909500122,
+    "test_top1_accuracy": 57.8125,
+    "test_top3_accuracy": 85.9375,
+    "training_time": 107.04052319994662,
+    "best_epoch": 3,
+    "best_val_loss": 1.349042296409607,
+    "plots": {
+        "loss_curve": "Resnet128_MobilenetV2_Multi_ATS_KD\\Results\\student_samplewise_ATS\\loss_curve.png",
+        "accuracy_curve": "Resnet128_MobilenetV2_Multi_ATS_KD\\Results\\student_samplewise_ATS\\accuracy_curve.png",
+        "top1_top3_comparison": "Resnet128_MobilenetV2_Multi_ATS_KD\\Results\\student_samplewise_ATS\\top1_top3_comparison.png",
+        "Test_confusion_matrix": "Resnet128_MobilenetV2_Multi_ATS_KD\\Results\\student_samplewise_ATS\\Test_confusion_matrix.png",
+        "Train_confusion_matrix": "Resnet128_MobilenetV2_Multi_ATS_KD\\Results\\student_samplewise_ATS\\Train_confusion_matrix.png"
+    },
+    "reports": {
+        "Test_classification_report": "Resnet128_MobilenetV2_Multi_ATS_KD\\Results\\student_samplewise_ATS\\Test_classification_report.txt",
+        "Train_classification_report": "Resnet128_MobilenetV2_Multi_ATS_KD\\Results\\student_samplewise_ATS\\Train_classification_report.txt",
+        "training_metrics": "Resnet128_MobilenetV2_Multi_ATS_KD\\Results\\student_samplewise_ATS\\training_metrics.txt",
+        "detailed_metrics": "Resnet128_MobilenetV2_Multi_ATS_KD\\Results\\student_samplewise_ATS\\detailed_metrics.txt"
+    }
+}

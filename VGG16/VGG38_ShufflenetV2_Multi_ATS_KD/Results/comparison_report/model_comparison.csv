@@ -1,0 +1,5 @@
+Model,Test Top-1 Accuracy (%),Test Top-3 Accuracy (%),Test Loss,Training Time (s),Best Epoch,Best Val Loss
+Teacher (Baseline),-,-,-,329.02,-,-
+Student1 (Samplewise ATS),57.81,85.94,1.2809,105.72,4,1.3493
+Student2 (Classwise ATS),14.06,85.94,1.3213,109.90,4,1.3754
+Student3 (Learnable ATS),14.06,85.94,1.3056,122.39,3,1.3590

@@ -1,0 +1,50 @@
+================================================================================
+VGG19 -> SHUFFLENETV2 MULTI-ATS KD EXPERIMENT
+================================================================================
+
+PHASE 1: TEACHER TRAINING
+--------------------------------------------------------------------------------
+Training Time: 00:05:41
+Save Directory: VGG19_ShufflenetV2_Multi_ATS_KD\Results\teacher
+
+PHASE 2: STUDENT1 - SAMPLEWISE ATS
+--------------------------------------------------------------------------------
+Test Top-1 Accuracy: 14.06%
+Test Top-3 Accuracy: 85.94%
+Test Loss: 1.4130
+Training Time: 00:01:49
+Best Epoch: 1
+Best Val Loss: 1.3918
+Save Directory: VGG19_ShufflenetV2_Multi_ATS_KD\Results\student1_samplewise_ATS
+
+PHASE 3: STUDENT2 - CLASSWISE ATS
+--------------------------------------------------------------------------------
+Test Top-1 Accuracy: 57.81%
+Test Top-3 Accuracy: 85.94%
+Test Loss: 1.2283
+Training Time: 00:01:51
+Best Epoch: 4
+Best Val Loss: 1.3248
+Save Directory: VGG19_ShufflenetV2_Multi_ATS_KD\Results\student2_classwise_ATS
+
+PHASE 4: STUDENT3 - LEARNABLE ATS
+--------------------------------------------------------------------------------
+Test Top-1 Accuracy: 57.81%
+Test Top-3 Accuracy: 85.94%
+Test Loss: 1.2271
+Training Time: 00:01:54
+Best Epoch: 4
+Best Val Loss: 1.3206
+Save Directory: VGG19_ShufflenetV2_Multi_ATS_KD\Results\student3_learnable_ATS
+
+COMPARISON SUMMARY
+--------------------------------------------------------------------------------
+Best Performer: Classwise ATS with 57.81% accuracy
+Fastest Training: Samplewise ATS
+
+Comparison Table:
+                    Model Test Top-1 Accuracy (%) Test Top-3 Accuracy (%) Test Loss Training Time (s) Best Epoch Best Val Loss
+       Teacher (Baseline)                       -                       -         -            341.42          -             -
+Student1 (Samplewise ATS)                   14.06                   85.94    1.4130            109.86          1        1.3918
+ Student2 (Classwise ATS)                   57.81                   85.94    1.2283            111.32          4        1.3248
+ Student3 (Learnable ATS)                   57.81                   85.94    1.2271            114.85          4        1.3206

@@ -1,0 +1,7 @@
+{
+    "flops": "N/A",
+    "ptflops_params": "N/A",
+    "total_params": 5482436,
+    "estimated_memory_usage_bytes": 21929744,
+    "avg_inference_time_seconds": 0.04915446996688843
+}

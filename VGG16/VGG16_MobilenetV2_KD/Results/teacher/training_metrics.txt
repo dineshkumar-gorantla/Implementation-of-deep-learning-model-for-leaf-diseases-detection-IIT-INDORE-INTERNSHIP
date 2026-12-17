@@ -1,0 +1,23 @@
+Epoch-wise Training and Validation Metrics:
+Epoch 1:
+  Train Loss: 1.3889, Train Top-1: 25.00%, Train Top-3: 71.35%
+  Val Loss: 1.3864, Val Top-1: 18.75%, Val Top-3: 81.25%
+
+Epoch 2:
+  Train Loss: 1.3879, Train Top-1: 24.22%, Train Top-3: 71.61%
+  Val Loss: 1.3865, Val Top-1: 18.75%, Val Top-3: 81.25%
+
+Epoch 3:
+  Train Loss: 1.3875, Train Top-1: 22.40%, Train Top-3: 77.60%
+  Val Loss: 1.3888, Val Top-1: 18.75%, Val Top-3: 56.25%
+
+Epoch 4:
+  Train Loss: 1.3868, Train Top-1: 22.14%, Train Top-3: 78.65%
+  Val Loss: 1.3901, Val Top-1: 18.75%, Val Top-3: 56.25%
+
+Epoch 5:
+  Train Loss: 1.3875, Train Top-1: 23.44%, Train Top-3: 75.00%
+  Val Loss: 1.3914, Val Top-1: 18.75%, Val Top-3: 56.25%
+
+Final Test Loss: 1.3951, Test Top-1: 14.06%, Test Top-3: 42.19%
+Total training time: 00:04:00

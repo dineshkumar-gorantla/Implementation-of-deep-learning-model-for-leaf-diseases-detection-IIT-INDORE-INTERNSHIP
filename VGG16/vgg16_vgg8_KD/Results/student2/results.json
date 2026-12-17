@@ -1,0 +1,78 @@
+{
+    "train_losses": [
+        2.3746567964553833,
+        1.677703857421875,
+        1.1374402046203613,
+        1.0099210739135742,
+        1.02675761282444
+    ],
+    "train_accuracies": [
+        28.125,
+        41.66666603088379,
+        50.0,
+        49.21875,
+        60.41666603088379
+    ],
+    "train_top1_accuracies": [
+        28.125,
+        41.66666603088379,
+        50.0,
+        49.21875,
+        60.41666603088379
+    ],
+    "train_top3_accuracies": [
+        72.39583206176758,
+        78.6458330154419,
+        87.23958206176758,
+        90.10416603088379,
+        86.19791603088379
+    ],
+    "val_losses": [
+        1.351825515429179,
+        1.3332722981770833,
+        1.4536830186843872,
+        1.3998650511105855,
+        1.5997782945632935
+    ],
+    "val_accuracies": [
+        43.75,
+        43.75,
+        18.75,
+        43.75,
+        18.75
+    ],
+    "val_top1_accuracies": [
+        43.75,
+        43.75,
+        18.75,
+        43.75,
+        18.75
+    ],
+    "val_top3_accuracies": [
+        81.25,
+        81.25,
+        81.25,
+        81.25,
+        81.25
+    ],
+    "best_epoch": 1,
+    "best_val_loss": 1.3332722981770833,
+    "test_loss": 1.5187588334083557,
+    "test_top1_accuracy": 14.0625,
+    "test_top3_accuracy": 85.9375,
+    "training_time": 261.2661214999971,
+    "testing_time": 3.363748800009489,
+    "plots": {
+        "loss_curve": "vgg16_vgg8_KD\\Results\\student2\\loss_curve.png",
+        "accuracy_curve": "vgg16_vgg8_KD\\Results\\student2\\accuracy_curve.png",
+        "top1_top3_comparison": "vgg16_vgg8_KD\\Results\\student2\\top1_top3_comparison.png",
+        "Test_confusion_matrix": "vgg16_vgg8_KD\\Results\\student2\\Test_confusion_matrix.png",
+        "Train_confusion_matrix": "vgg16_vgg8_KD\\Results\\student2\\Train_confusion_matrix.png"
+    },
+    "reports": {
+        "Test_classification_report": "vgg16_vgg8_KD\\Results\\student2\\Test_classification_report.txt",
+        "Train_classification_report": "vgg16_vgg8_KD\\Results\\student2\\Train_classification_report.txt",
+        "training_metrics": "vgg16_vgg8_KD\\Results\\student2\\training_metrics.txt",
+        "detailed_metrics": "vgg16_vgg8_KD\\Results\\student2\\detailed_metrics.txt"
+    }
+}

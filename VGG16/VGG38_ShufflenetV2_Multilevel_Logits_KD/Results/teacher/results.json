@@ -1,0 +1,43 @@
+{
+    "train_losses": [
+        1.3972654172352381
+    ],
+    "train_accuracies": [
+        21.428571428571427
+    ],
+    "train_top1_accuracies": [
+        21.428571428571427
+    ],
+    "train_top3_accuracies": [
+        75.0
+    ],
+    "val_losses": [
+        1.3865660164091322
+    ],
+    "val_accuracies": [
+        25.0
+    ],
+    "val_top1_accuracies": [
+        25.0
+    ],
+    "val_top3_accuracies": [
+        75.0
+    ],
+    "test_loss": 1.3847234010696412,
+    "test_top1_accuracy": 32.5,
+    "test_top3_accuracy": 77.5,
+    "training_time": 98.15279620001093,
+    "plots": {
+        "loss_curve": "VGG38_ShufflenetV2_Multilevel_Logits_KD\\Results\\teacher\\loss_curve.png",
+        "accuracy_curve": "VGG38_ShufflenetV2_Multilevel_Logits_KD\\Results\\teacher\\accuracy_curve.png",
+        "top1_top3_comparison": "VGG38_ShufflenetV2_Multilevel_Logits_KD\\Results\\teacher\\top1_top3_comparison.png",
+        "Test_confusion_matrix": "VGG38_ShufflenetV2_Multilevel_Logits_KD\\Results\\teacher\\confusion_matrix_Test_confusion_matrix.png.png",
+        "Train_confusion_matrix": "VGG38_ShufflenetV2_Multilevel_Logits_KD\\Results\\teacher\\confusion_matrix_Train_confusion_matrix.png.png"
+    },
+    "reports": {
+        "Test_classification_report": "VGG38_ShufflenetV2_Multilevel_Logits_KD\\Results\\teacher\\classification_report_Test_classification_report.txt.txt",
+        "Train_classification_report": "VGG38_ShufflenetV2_Multilevel_Logits_KD\\Results\\teacher\\classification_report_Train_classification_report.txt.txt",
+        "training_metrics": "VGG38_ShufflenetV2_Multilevel_Logits_KD\\Results\\teacher\\training_metrics.txt",
+        "detailed_metrics": "VGG38_ShufflenetV2_Multilevel_Logits_KD\\Results\\teacher\\detailed_metrics.json"
+    }
+}

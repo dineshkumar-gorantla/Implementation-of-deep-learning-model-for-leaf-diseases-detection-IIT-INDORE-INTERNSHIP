@@ -1,0 +1,308 @@
+{
+    "experiment_name": "Resnet50_Effb0_Multi_ATS_KD",
+    "configuration": {
+        "teacher_epochs": 5,
+        "student_epochs": 5,
+        "batch_size": 32,
+        "teacher_lr": 0.0001,
+        "student_lr": 0.0001,
+        "T_base": 5.0,
+        "T_min": 1.0,
+        "T_max": 15.0,
+        "ats_method": "max_logit",
+        "alpha": 0.75
+    },
+    "dataset": {
+        "num_classes": 4,
+        "train_samples": 108,
+        "val_samples": 72,
+        "test_samples": 36,
+        "class_names": [
+            "Grape___Black_rot",
+            "Grape___Esca",
+            "Grape___Leaf_blight",
+            "Grape___healthy"
+        ]
+    },
+    "results": {
+        "teacher": {
+            "training_time": 773.1386187999742,
+            "save_dir": "Resnet50_Effb0_Multi_ATS_KD\\Results\\teacher"
+        },
+        "student1_samplewise": {
+            "train_losses": [
+                1.1211292743682861,
+                1.1041110455989838,
+                1.117888480424881,
+                1.1304321885108948,
+                1.1131435334682465
+            ],
+            "train_accuracies": [
+                18.489583253860474,
+                27.34375,
+                27.34375,
+                27.864583015441895,
+                25.78125
+            ],
+            "train_top1_accuracies": [
+                18.489583253860474,
+                27.34375,
+                27.34375,
+                27.864583015441895,
+                25.78125
+            ],
+            "train_top3_accuracies": [
+                73.4375,
+                76.5625,
+                80.20833206176758,
+                78.125,
+                78.64583206176758
+            ],
+            "val_losses": [
+                1.385276158650716,
+                1.3810092210769653,
+                1.3784706592559814,
+                1.3762809832890828,
+                1.3744828701019287
+            ],
+            "val_accuracies": [
+                18.75,
+                18.75,
+                43.75,
+                43.75,
+                43.75
+            ],
+            "val_top1_accuracies": [
+                18.75,
+                18.75,
+                43.75,
+                43.75,
+                43.75
+            ],
+            "val_top3_accuracies": [
+                81.25,
+                81.25,
+                81.25,
+                81.25,
+                81.25
+            ],
+            "test_loss": 1.3646652698516846,
+            "test_top1_accuracy": 57.8125,
+            "test_top3_accuracy": 85.9375,
+            "training_time": 554.165011499892,
+            "best_epoch": 4,
+            "best_val_loss": 1.3744828701019287,
+            "plots": {
+                "loss_curve": "Resnet50_Effb0_Multi_ATS_KD\\Results\\student1_samplewise_ATS\\loss_curve.png",
+                "accuracy_curve": "Resnet50_Effb0_Multi_ATS_KD\\Results\\student1_samplewise_ATS\\accuracy_curve.png",
+                "top1_top3_comparison": "Resnet50_Effb0_Multi_ATS_KD\\Results\\student1_samplewise_ATS\\top1_top3_comparison.png",
+                "Test_confusion_matrix": "Resnet50_Effb0_Multi_ATS_KD\\Results\\student1_samplewise_ATS\\Test_confusion_matrix.png",
+                "Train_confusion_matrix": "Resnet50_Effb0_Multi_ATS_KD\\Results\\student1_samplewise_ATS\\Train_confusion_matrix.png"
+            },
+            "reports": {
+                "Test_classification_report": "Resnet50_Effb0_Multi_ATS_KD\\Results\\student1_samplewise_ATS\\Test_classification_report.txt",
+                "Train_classification_report": "Resnet50_Effb0_Multi_ATS_KD\\Results\\student1_samplewise_ATS\\Train_classification_report.txt",
+                "training_metrics": "Resnet50_Effb0_Multi_ATS_KD\\Results\\student1_samplewise_ATS\\training_metrics.txt",
+                "detailed_metrics": "Resnet50_Effb0_Multi_ATS_KD\\Results\\student1_samplewise_ATS\\detailed_metrics.txt"
+            }
+        },
+        "student2_classwise": {
+            "train_losses": [
+                1.0961424112319946,
+                1.0954127311706543,
+                1.1028457581996918,
+                1.1010699272155762,
+                1.095704346895218
+            ],
+            "train_accuracies": [
+                28.90625,
+                33.85416650772095,
+                28.90625,
+                34.114583015441895,
+                31.25
+            ],
+            "train_top1_accuracies": [
+                28.90625,
+                33.85416650772095,
+                28.90625,
+                34.114583015441895,
+                31.25
+            ],
+            "train_top3_accuracies": [
+                80.72916603088379,
+                81.25,
+                70.8333330154419,
+                78.90625,
+                79.42708206176758
+            ],
+            "val_losses": [
+                1.3815864324569702,
+                1.3790929714838664,
+                1.3745731910069783,
+                1.3694366614023845,
+                1.364672859509786
+            ],
+            "val_accuracies": [
+                43.75,
+                43.75,
+                43.75,
+                43.75,
+                43.75
+            ],
+            "val_top1_accuracies": [
+                43.75,
+                43.75,
+                43.75,
+                43.75,
+                43.75
+            ],
+            "val_top3_accuracies": [
+                81.25,
+                81.25,
+                81.25,
+                81.25,
+                81.25
+            ],
+            "test_loss": 1.3466710448265076,
+            "test_top1_accuracy": 57.8125,
+            "test_top3_accuracy": 85.9375,
+            "training_time": 636.7130576999625,
+            "best_epoch": 4,
+            "best_val_loss": 1.364672859509786,
+            "plots": {
+                "loss_curve": "Resnet50_Effb0_Multi_ATS_KD\\Results\\student2_classwise_ATS\\loss_curve.png",
+                "accuracy_curve": "Resnet50_Effb0_Multi_ATS_KD\\Results\\student2_classwise_ATS\\accuracy_curve.png",
+                "top1_top3_comparison": "Resnet50_Effb0_Multi_ATS_KD\\Results\\student2_classwise_ATS\\top1_top3_comparison.png",
+                "Test_confusion_matrix": "Resnet50_Effb0_Multi_ATS_KD\\Results\\student2_classwise_ATS\\Test_confusion_matrix.png",
+                "Train_confusion_matrix": "Resnet50_Effb0_Multi_ATS_KD\\Results\\student2_classwise_ATS\\Train_confusion_matrix.png"
+            },
+            "reports": {
+                "Test_classification_report": "Resnet50_Effb0_Multi_ATS_KD\\Results\\student2_classwise_ATS\\Test_classification_report.txt",
+                "Train_classification_report": "Resnet50_Effb0_Multi_ATS_KD\\Results\\student2_classwise_ATS\\Train_classification_report.txt",
+                "training_metrics": "Resnet50_Effb0_Multi_ATS_KD\\Results\\student2_classwise_ATS\\training_metrics.txt",
+                "detailed_metrics": "Resnet50_Effb0_Multi_ATS_KD\\Results\\student2_classwise_ATS\\detailed_metrics.txt"
+            }
+        },
+        "student3_learnable": {
+            "train_losses": [
+                1.1013628542423248,
+                1.1689469516277313,
+                1.1016044616699219,
+                1.1024274230003357,
+                1.1052688658237457
+            ],
+            "train_accuracies": [
+                26.822916030883786,
+                26.5625,
+                31.510416030883786,
+                27.34375,
+                34.895833015441895
+            ],
+            "train_top1_accuracies": [
+                26.822916030883786,
+                26.5625,
+                31.510416030883786,
+                27.34375,
+                34.895833015441895
+            ],
+            "train_top3_accuracies": [
+                73.95833206176758,
+                77.86458206176758,
+                82.29166603088379,
+                83.33333206176758,
+                80.20833206176758
+            ],
+            "val_losses": [
+                1.3846358458201091,
+                1.3814926544825237,
+                1.3766932090123494,
+                1.3719438711802165,
+                1.3688346942265828
+            ],
+            "val_accuracies": [
+                18.75,
+                18.75,
+                18.75,
+                43.75,
+                43.75
+            ],
+            "val_top1_accuracies": [
+                18.75,
+                18.75,
+                18.75,
+                43.75,
+                43.75
+            ],
+            "val_top3_accuracies": [
+                81.25,
+                81.25,
+                81.25,
+                81.25,
+                81.25
+            ],
+            "test_loss": 1.3534979224205017,
+            "test_top1_accuracy": 57.8125,
+            "test_top3_accuracy": 85.9375,
+            "training_time": 736.3056985000148,
+            "best_epoch": 4,
+            "best_val_loss": 1.3688346942265828,
+            "plots": {
+                "loss_curve": "Resnet50_Effb0_Multi_ATS_KD\\Results\\student3_learnable_ATS\\loss_curve.png",
+                "accuracy_curve": "Resnet50_Effb0_Multi_ATS_KD\\Results\\student3_learnable_ATS\\accuracy_curve.png",
+                "top1_top3_comparison": "Resnet50_Effb0_Multi_ATS_KD\\Results\\student3_learnable_ATS\\top1_top3_comparison.png",
+                "Test_confusion_matrix": "Resnet50_Effb0_Multi_ATS_KD\\Results\\student3_learnable_ATS\\Test_confusion_matrix.png",
+                "Train_confusion_matrix": "Resnet50_Effb0_Multi_ATS_KD\\Results\\student3_learnable_ATS\\Train_confusion_matrix.png"
+            },
+            "reports": {
+                "Test_classification_report": "Resnet50_Effb0_Multi_ATS_KD\\Results\\student3_learnable_ATS\\Test_classification_report.txt",
+                "Train_classification_report": "Resnet50_Effb0_Multi_ATS_KD\\Results\\student3_learnable_ATS\\Train_classification_report.txt",
+                "training_metrics": "Resnet50_Effb0_Multi_ATS_KD\\Results\\student3_learnable_ATS\\training_metrics.txt",
+                "detailed_metrics": "Resnet50_Effb0_Multi_ATS_KD\\Results\\student3_learnable_ATS\\detailed_metrics.txt"
+            }
+        },
+        "comparison": {
+            "Model": [
+                "Teacher (Baseline)",
+                "Student1 (Samplewise ATS)",
+                "Student2 (Classwise ATS)",
+                "Student3 (Learnable ATS)"
+            ],
+            "Test Top-1 Accuracy (%)": [
+                "-",
+                "57.81",
+                "57.81",
+                "57.81"
+            ],
+            "Test Top-3 Accuracy (%)": [
+                "-",
+                "85.94",
+                "85.94",
+                "85.94"
+            ],
+            "Test Loss": [
+                "-",
+                "1.3647",
+                "1.3467",
+                "1.3535"
+            ],
+            "Training Time (s)": [
+                "773.14",
+                "667.41",
+                "796.36",
+                "891.61"
+            ],
+            "Best Epoch": [
+                "-",
+                "4",
+                "4",
+                "4"
+            ],
+            "Best Val Loss": [
+                "-",
+                "1.3745",
+                "1.3647",
+                "1.3688"
+            ]
+        }
+    }
+}

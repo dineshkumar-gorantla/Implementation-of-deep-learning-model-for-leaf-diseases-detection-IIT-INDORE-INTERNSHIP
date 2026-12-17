@@ -1,0 +1,74 @@
+{
+    "train_losses": [
+        1.2979868352413177,
+        1.2489092350006104,
+        1.2311545610427856,
+        1.2364466488361359,
+        1.2303836643695831
+    ],
+    "train_accuracies": [
+        24.739583015441895,
+        28.90625,
+        23.69791603088379,
+        21.354166507720947,
+        25.0
+    ],
+    "train_top1_accuracies": [
+        24.739583015441895,
+        28.90625,
+        23.69791603088379,
+        21.354166507720947,
+        25.0
+    ],
+    "train_top3_accuracies": [
+        74.73958206176758,
+        80.20833206176758,
+        79.6875,
+        76.5625,
+        72.13541603088379
+    ],
+    "val_losses": [
+        1.383290688196818,
+        1.3695820172627766,
+        1.351547082265218,
+        1.3347838322321575,
+        1.3226513862609863
+    ],
+    "val_accuracies": [
+        18.75,
+        43.75,
+        43.75,
+        43.75,
+        43.75
+    ],
+    "val_top1_accuracies": [
+        18.75,
+        43.75,
+        43.75,
+        43.75,
+        43.75
+    ],
+    "val_top3_accuracies": [
+        81.25,
+        81.25,
+        81.25,
+        81.25,
+        81.25
+    ],
+    "best_epoch": 4,
+    "best_val_loss": 1.3226513862609863,
+    "test_loss": 1.2575508952140808,
+    "test_top1_accuracy": 57.8125,
+    "test_top3_accuracy": 85.9375,
+    "training_time": 105.98204219993204,
+    "testing_time": 0.36908540001604706,
+    "plots": {
+        "loss_curve": "VGG19_ShufflenetV2_KD\\Results\\student2\\loss_curve.png",
+        "accuracy_curve": "VGG19_ShufflenetV2_KD\\Results\\student2\\accuracy_curve.png",
+        "top1_top3_comparison": "VGG19_ShufflenetV2_KD\\Results\\student2\\top1_top3_comparison.png"
+    },
+    "reports": {
+        "training_metrics": "VGG19_ShufflenetV2_KD\\Results\\student2\\training_metrics.txt",
+        "detailed_metrics": "VGG19_ShufflenetV2_KD\\Results\\student2\\detailed_metrics.txt"
+    }
+}

@@ -1,0 +1,8 @@
+VGG16 -> MobileNetV2 Multi-ATS KD Comparison
+============================================================
+
+                             model               type  train_time_sec  test_top1  test_top3
+                     Teacher_VGG16            teacher      282.325297        NaN        NaN
+Student_MobileNetV2_samplewise_ATS student_samplewise      168.908775    57.8125    85.9375
+ Student_MobileNetV2_classwise_ATS  student_classwise      164.422620    57.8125    85.9375
+ Student_MobileNetV2_learnable_ATS  student_learnable      142.191255    57.8125    85.9375

@@ -1,0 +1,75 @@
+{
+    "train_losses": [
+        1.387665182352066,
+        1.386383205652237,
+        1.3873065412044525,
+        1.388434886932373,
+        1.3852248191833496
+    ],
+    "train_accuracies": [
+        17.708333253860474,
+        27.34375,
+        25.520833015441895,
+        25.520833015441895,
+        25.520833015441895
+    ],
+    "train_top1_accuracies": [
+        17.708333253860474,
+        27.34375,
+        25.520833015441895,
+        25.520833015441895,
+        25.520833015441895
+    ],
+    "train_top3_accuracies": [
+        74.73958206176758,
+        76.82291603088379,
+        67.96875,
+        71.61458206176758,
+        76.82291603088379
+    ],
+    "val_losses": [
+        1.3866839408874512,
+        1.385279893875122,
+        1.3872650067011516,
+        1.3876760005950928,
+        1.3869048754374187
+    ],
+    "val_accuracies": [
+        18.75,
+        18.75,
+        18.75,
+        18.75,
+        18.75
+    ],
+    "val_top1_accuracies": [
+        18.75,
+        18.75,
+        18.75,
+        18.75,
+        18.75
+    ],
+    "val_top3_accuracies": [
+        81.25,
+        81.25,
+        81.25,
+        81.25,
+        81.25
+    ],
+    "test_loss": 1.3872351050376892,
+    "test_top1_accuracy": 14.0625,
+    "test_top3_accuracy": 85.9375,
+    "training_time": 236.78593110002112,
+    "plots": {
+        "loss_curve": "VGG16_MobilenetV2_Multilevel_Logits_KD\\Results\\teacher\\loss_curve.png",
+        "accuracy_curve": "VGG16_MobilenetV2_Multilevel_Logits_KD\\Results\\teacher\\accuracy_curve.png",
+        "top1_top3_comparison": "VGG16_MobilenetV2_Multilevel_Logits_KD\\Results\\teacher\\top1_top3_comparison.png",
+        "Test_confusion_matrix": "VGG16_MobilenetV2_Multilevel_Logits_KD\\Results\\teacher\\confusion_matrix_Test_confusion_matrix.png.png",
+        "Train_confusion_matrix": "VGG16_MobilenetV2_Multilevel_Logits_KD\\Results\\teacher\\confusion_matrix_Train_confusion_matrix.png.png"
+    },
+    "reports": {
+        "Test_classification_report": "VGG16_MobilenetV2_Multilevel_Logits_KD\\Results\\teacher\\classification_report_Test_classification_report.txt.txt",
+        "Train_classification_report": "VGG16_MobilenetV2_Multilevel_Logits_KD\\Results\\teacher\\classification_report_Train_classification_report.txt.txt",
+        "training_metrics": "VGG16_MobilenetV2_Multilevel_Logits_KD\\Results\\teacher\\training_metrics.txt",
+        "detailed_metrics": "VGG16_MobilenetV2_Multilevel_Logits_KD\\Results\\teacher\\detailed_metrics.json"
+    }
+}
